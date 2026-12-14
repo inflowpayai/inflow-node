@@ -101,7 +101,7 @@ importers:
         version: 5.3.0
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@inflowpayai/mpp':
         specifier: workspace:^
@@ -132,7 +132,7 @@ importers:
         version: 16.6.1
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@types/node':
         specifier: ^24.13.3
@@ -154,7 +154,7 @@ importers:
         version: 16.6.1
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@types/node':
         specifier: ^24.13.3
@@ -179,7 +179,7 @@ importers:
         version: 5.3.0
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@types/express':
         specifier: ^5.0.6
@@ -207,7 +207,7 @@ importers:
         version: 5.3.0
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@types/express':
         specifier: ^5.0.6
@@ -238,7 +238,7 @@ importers:
         version: 4.13.13
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
     devDependencies:
       '@types/node':
         specifier: ^24.13.3
@@ -259,8 +259,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-buyer
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       axios:
         specifier: ^1.20.0
         version: 1.20.0
@@ -287,8 +287,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-buyer
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -306,11 +306,11 @@ importers:
   examples/x402-buyer-x402-evm:
     dependencies:
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/evm':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -334,11 +334,11 @@ importers:
         specifier: ^8.6.0
         version: 8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/svm':
-        specifier: ^2.31.0
-        version: 2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
+        specifier: ^2.34.0
+        version: 2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
       bs58:
         specifier: ^6.0.0
         version: 6.0.0
@@ -365,14 +365,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-seller
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/evm':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/express':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -405,20 +405,20 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-seller
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/evm':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/express':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/extensions':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/paywall':
-        specifier: ^2.31.0
-        version: 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@3.25.76)
+        specifier: ^2.34.0
+        version: 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@3.25.76)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -448,11 +448,11 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-seller
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/fastify':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -482,11 +482,11 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-seller
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/hono':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
@@ -513,17 +513,17 @@ importers:
         specifier: workspace:^
         version: link:../../packages/x402-seller
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/next':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
       dotenv:
         specifier: ^16.6.1
         version: 16.6.1
       next:
-        specifier: ~16.4.5
-        version: 16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        specifier: ~16.4.6
+        version: 16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     devDependencies:
       '@types/node':
         specifier: ^24.13.3
@@ -545,7 +545,7 @@ importers:
         version: 5.1.0(vitest@5.1.0)
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       msw:
         specifier: ^2.15.0
         version: 2.15.0(@types/node@24.13.3)(typescript@5.9.3)
@@ -564,7 +564,7 @@ importers:
         version: 5.1.0(vitest@5.1.0)
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       msw:
         specifier: ^2.15.0
         version: 2.15.0(@types/node@24.13.3)(typescript@5.9.3)
@@ -594,7 +594,7 @@ importers:
         version: 4.13.13
       mppx:
         specifier: ^0.22.14
-        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+        version: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       msw:
         specifier: ^2.15.0
         version: 2.15.0(@types/node@24.13.3)(typescript@5.9.3)
@@ -611,8 +611,8 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(vitest@5.1.0)
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       msw:
         specifier: ^2.15.0
         version: 2.15.0(@types/node@24.13.3)(typescript@5.9.3)
@@ -633,17 +633,17 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(vitest@5.1.0)
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/evm':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/extensions':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/svm':
-        specifier: ^2.31.0
-        version: 2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
+        specifier: ^2.34.0
+        version: 2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
       fast-check:
         specifier: ^3.23.2
         version: 3.23.2
@@ -667,29 +667,29 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(vitest@5.1.0)
       '@x402/core':
-        specifier: ^2.31.0
-        version: 2.31.0
+        specifier: ^2.34.0
+        version: 2.34.0
       '@x402/evm':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/express':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/extensions':
-        specifier: ^2.31.0
-        version: 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/fastify':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/hono':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/next':
-        specifier: ^2.31.0
-        version: 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^2.34.0
+        version: 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@x402/paywall':
-        specifier: ^2.31.0
-        version: 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
+        specifier: ^2.34.0
+        version: 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
       express:
         specifier: ^5.3.0
         version: 5.3.0
@@ -706,8 +706,8 @@ importers:
         specifier: ^2.15.0
         version: 2.15.0(@types/node@24.13.3)(typescript@5.9.3)
       next:
-        specifier: ~16.4.5
-        version: 16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        specifier: ~16.4.6
+        version: 16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       viem:
         specifier: ^2.57.19
         version: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -1507,57 +1507,57 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@next/env@16.4.5':
-    resolution: {integrity: sha512-JwSPwpdkZL5VMl2jA/q+JI8MZdweAL3xmw5/tb9y/TLtmS0YXZnmYDzSihwk8xTj1OL+WM53gTqaj96yuLp6Xw==}
+  '@next/env@16.4.6':
+    resolution: {integrity: sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA==}
 
-  '@next/swc-darwin-arm64@16.4.5':
-    resolution: {integrity: sha512-W5TniBzWKASbNNwHZ/S/f1MxQUXU/LdjklVMWA0Ujbfl7SZnUzFls45hO0i/sF7Bx1jJBWp7WWmoQajXtX/O8A==}
+  '@next/swc-darwin-arm64@16.4.6':
+    resolution: {integrity: sha512-kJ4VVZkley17xKaJx72QN2IBqjrj7zenCQZaUF0l9ShS/1Mt2kW4+Z5KGG6vgr3L/J562xTOizVyM1iA/u5nlg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.4.5':
-    resolution: {integrity: sha512-uWq4qkHapBDS1oFltWS4YxTb9pLHAtLNcpbuK6SmRsebLYZqpBML/j/C0op+50JYGTpZgVL/DWNt/6oWlamrrw==}
+  '@next/swc-darwin-x64@16.4.6':
+    resolution: {integrity: sha512-eIPGZIqC+8JKaeZmvnCANJQF4xWkkHqSnAAajtFxgwDMAOnCgxNvP52SeWZ41PyVwoe+Le/NQuZSaQ8j7YshSA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.4.5':
-    resolution: {integrity: sha512-FdRcyOx5u5P51mlAqLB9EXdd8jZO5fsdHtk4BAQSkqOywCsbTNN/rmw+jO7pnmjNdAtu2AG46NzbCL2FPDrrgw==}
+  '@next/swc-linux-arm64-gnu@16.4.6':
+    resolution: {integrity: sha512-9nI6O8vvczH2D9ZNdMGqb/3NuT15T9ksOZnAmx9/gjF2cOi74+xxyf1Hk96uIMfm14c9y6wHeBq6SH8g6udvcA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@16.4.5':
-    resolution: {integrity: sha512-cyvmmgtRXR8aGVT86wi9Py53IlfyCx7P2fZxuAXAoTummDnhKtUyjrMeXfapqp4qgD+gT5RqyGD/VfA16jEK7Q==}
+  '@next/swc-linux-arm64-musl@16.4.6':
+    resolution: {integrity: sha512-7/qPhTxDp2ScluOJOhLuhWmlA17o1yZ0SIgpISBCpBxXgtnK4+KGywBpFkfLPiU1rnSM1faFGzYkH6i7JdTrqA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@16.4.5':
-    resolution: {integrity: sha512-hPc+Fl+N22DAvqZHq559NmamXboOX5Lu8I5Wl0DezfrhTk1Zz21NQeYoZDmNI/NjTcrdsVxM72Fzn2lI+Q+vAw==}
+  '@next/swc-linux-x64-gnu@16.4.6':
+    resolution: {integrity: sha512-oOpbNa8XOW1qCGd9VvzC4fbkkRxEls7/WI6tz+YHC0xRA7KpV1U7DrAnCPjzVyOk/karzWEepCOcTIDmwK8FwQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@16.4.5':
-    resolution: {integrity: sha512-gbACYE8IP/jlprNTpiWXHb8N9CofOzpnEwH2SrIz1dUbiJf1FbDssDupCAPeP1Taxe8mgG20sGZamJI7KFOdZw==}
+  '@next/swc-linux-x64-musl@16.4.6':
+    resolution: {integrity: sha512-aM8CZ+OR2EwXaAYw7KGkW2GDmNDsLBIRe1MMRZCJPTdw/xhTD0IMUVO4sf3KqrzuRouGzwwLZn34+gFeVXiUQA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@16.4.5':
-    resolution: {integrity: sha512-+8gj++ZMo8H20Xh2ijjNqyFk5LPLw0AC4Fs4Tq/G94rjjQXhOjN4jgSWsWKPFsyY26hfIeemJIwKtMxOsp5GBA==}
+  '@next/swc-win32-arm64-msvc@16.4.6':
+    resolution: {integrity: sha512-U0p7/tEtqvHX2crhd841CDwKtp5CFkKXVjOhmfccR3Pvp64sj8KBwRqsvltqLOwVBbj0NtkxwXSDpEHYGbxeXQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.4.5':
-    resolution: {integrity: sha512-qNZj66pYXnaWLiF9R9GUbfBdrCv7kC6TaZfIwB2KH5WPc/8pEM3nVOj8hpQhWJU8S94rlH5MPDcX15+RrgUhiw==}
+  '@next/swc-win32-x64-msvc@16.4.6':
+    resolution: {integrity: sha512-3ZG15/5WIdlTQsIEvc9sPTTSL5XFrlLklIKmfF4fwsDnoAhu6NcBDXsk3mbGxNyo6aVLEGex+fHCv2MahY7a9g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -2998,18 +2998,6 @@ packages:
       typescript:
         optional: true
 
-  '@wagmi/core@2.21.2':
-    resolution: {integrity: sha512-Rp4waam2z0FQUDINkJ91jq38PI5wFUHCv1YBL2LXzAQswaEk1ZY8d6+WG3vYGhFHQ22DXy2AlQ8IWmj+2EG3zQ==}
-    peerDependencies:
-      '@tanstack/query-core': '>=5.0.0'
-      typescript: '>=5.0.4'
-      viem: 2.x
-    peerDependenciesMeta:
-      '@tanstack/query-core':
-        optional: true
-      typescript:
-        optional: true
-
   '@wagmi/core@2.22.1':
     resolution: {integrity: sha512-cG/xwQWsBEcKgRTkQVhH29cbpbs/TdcUJVFXCyri3ZknxhMyGv0YEjTcrNpRgt2SaswL1KrvslSNYKKo+5YEAg==}
     peerDependencies:
@@ -3184,59 +3172,59 @@ packages:
   '@walletconnect/window-metadata@1.0.1':
     resolution: {integrity: sha512-9koTqyGrM2cqFRW517BPY/iEtUDx2r1+Pwwu5m7sJ7ka79wi3EyqhqcICk/yDmv6jAS1rjKgTKXlEhanYjijcA==}
 
-  '@x402/core@2.31.0':
-    resolution: {integrity: sha512-7ToCOwHfftfFEERW5Mp6Fc5U1+JrtCLTkbQnEVsBl13IutltP9lWIBYi/J+zy8vQWaLUmACq8A2qywzdt/RRIQ==}
+  '@x402/core@2.34.0':
+    resolution: {integrity: sha512-4cOv3NfmNOpiLVMY5H8EYPFOI6OXKds0DMZNlJX5jKkkO+352EoZjyUhsxMqTE0zXa5AQsFhby/a37o5gFJbtg==}
 
-  '@x402/evm@2.31.0':
-    resolution: {integrity: sha512-CCOqou/7f0/5kKQXlcVvWbiVnFmk/CqaSCs8YkJ2GPzxDYoQD13iKAjo0Uv7y/dVlkkOH0p/eJVxgcrO6aagbw==}
+  '@x402/evm@2.34.0':
+    resolution: {integrity: sha512-yzwV+88/pi1TLRkB9uzqaj3RFBwgbGbAxg3Eqe1tv13UBC9/c7qBcDQ5vX8XmyL22qhmtqrvgLiuzXgb4hEJ7w==}
 
-  '@x402/express@2.31.0':
-    resolution: {integrity: sha512-hUumfQGb8mNdwkpLAZuuoHCJ3p5gNtu5/yRaZNRNqQILp155Ur2tJQCizPQZR1XNsZ6mXwJG4+5rE1iW0f/9sg==}
+  '@x402/express@2.34.0':
+    resolution: {integrity: sha512-vC836pyplX1FFGkb3jNeNHx3eboy5Sh1bw055TGEB3TwvOjDrf9aiKCAhUXAHYPMhUZNDWPViLmy9FAzjgfIgw==}
     peerDependencies:
-      '@x402/paywall': ^2.31.0
+      '@x402/paywall': ^2.34.0
       express: ^4.22.3 || ^5.3.0
     peerDependenciesMeta:
       '@x402/paywall':
         optional: true
 
-  '@x402/extensions@2.31.0':
-    resolution: {integrity: sha512-hFq11UtXNWPirZSZjZuWFHvjetYvFQmkQSZcNEMaQYxOz70ZLNFmIdXfG2J/B8YGE2nS2d223Hz9Lnkrxw+Sqw==}
+  '@x402/extensions@2.34.0':
+    resolution: {integrity: sha512-pNRYp9BYZtYblXpFKPRdk3K4zV3joNT/4wI2XVSvJsa+eVv9TXtMw7+WwK6Pk1IeqYx10QqxHn41B3xfu72Czg==}
 
-  '@x402/fastify@2.31.0':
-    resolution: {integrity: sha512-fuw6/JQesTmBLz/WwjkLH2h6cuCshWT/qULrwCjeJYiEqUq3S6ik+3tennF10wlF0JgpD4wxO6NRzV3eFPGiMA==}
+  '@x402/fastify@2.34.0':
+    resolution: {integrity: sha512-NtrhEbCjGrSvzEWwqhNugqTfhkNuv0zM8QC8HbuEl9V5+vfKUZRuEEqObpzB8tPh4TDj03LoSml7DxssURyJ9g==}
     peerDependencies:
-      '@x402/paywall': ^2.31.0
+      '@x402/paywall': ^2.34.0
       fastify: '>=5.12.5 <6.0.0'
     peerDependenciesMeta:
       '@x402/paywall':
         optional: true
 
-  '@x402/hono@2.31.0':
-    resolution: {integrity: sha512-+QM8Kr4rCvxIb7RT7ELnNc0bEzwX7v2e6OUclqRK3LyTmzgoSmSm/PA+vrXc3HMySCfHNQIQOYGGwUhz8nBsZg==}
+  '@x402/hono@2.34.0':
+    resolution: {integrity: sha512-XwWB37MFEy1darVsaTNe/mXmKHFJKOv9sLxlVCpN00NoLTh7/EzPFN+hQGNsThRZWZDhmomWWpdIRCTK1gUYAg==}
     peerDependencies:
-      '@x402/paywall': ^2.31.0
+      '@x402/paywall': ^2.34.0
       hono: '>=4.13.7 <5.0.0'
     peerDependenciesMeta:
       '@x402/paywall':
         optional: true
 
-  '@x402/next@2.31.0':
-    resolution: {integrity: sha512-UtWwuWvs9oVN5kCX2TKDF+ZgM/6jnAMV8+SyuRgRQ3dlCImo45mA/vjB8k/2KARhI1I2NN1WGIcBKbZ2ghQclw==}
+  '@x402/next@2.34.0':
+    resolution: {integrity: sha512-qh9ZLFZEH4UgtZt2xQD3vFvk9nT29A5dSwxHj8KvZiUPP69C8OLxaGuwZEluYAUA+2xrbFwci98GuWEr/5yI6w==}
     peerDependencies:
-      '@x402/paywall': ^2.31.0
-      next: '>=16.4.1'
+      '@x402/paywall': ^2.34.0
+      next: '>=16.4.6'
     peerDependenciesMeta:
       '@x402/paywall':
         optional: true
 
-  '@x402/paywall@2.31.0':
-    resolution: {integrity: sha512-oNl+b1gujzCjp9RemsqxwyX9E+e6OaBNolhNDsAEr0kdVTyK9Z4EHYeFAFFTxlWGdBHTzEH4UzXDiu/5eNpxvA==}
+  '@x402/paywall@2.34.0':
+    resolution: {integrity: sha512-byr0HRcR4dtjI/EKiWIiaauTI/mm/ldx1B84766Q0ASsYeUbUhpMzlRS78trwuZr4oFDwbCjSRUIqsL2AJV3rg==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
 
-  '@x402/svm@2.31.0':
-    resolution: {integrity: sha512-nWoh/wVG/rbIB9tY3GZKh7G/E1vUVFCP8Y+CAQJVSH+weqMpenqIRzoX8Q3Y94L6ZL5QD9BEgUSIkJmbuVb3ig==}
+  '@x402/svm@2.34.0':
+    resolution: {integrity: sha512-+oiwIMbODW8iQSeFGE+tLyn4Ih1c957uphaU+d6UgY+9FSSfuicZZ6bT1PrYrNvJygBBGnzmkOVc5GP+HyCsXQ==}
     peerDependencies:
       '@solana/kit': '>=8.0.0'
 
@@ -4782,8 +4770,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  next@16.4.5:
-    resolution: {integrity: sha512-rmdfsWosjTUO+6R0S3KokoIk6Kj0sWDRTe86tZHdqaWH/oXq/udX3/4xb+YQi7aWbyEFoglDU54kaifLCdXbBw==}
+  next@16.4.6:
+    resolution: {integrity: sha512-QZJiYhaZLJMo2KpkQGQIwvmd79WVsAWeYIU554a8d7zArS3si/IRy3lBNV/rtYhE70oLwdLYhPAXLPx8HwcwtA==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -6335,9 +6323,9 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)':
+  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)':
     dependencies:
-      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@noble/hashes': 1.4.0
       clsx: 1.2.1
       eventemitter3: 5.0.1
@@ -6364,9 +6352,9 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)':
+  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
-      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@noble/hashes': 1.4.0
       clsx: 1.2.1
       eventemitter3: 5.0.1
@@ -6393,9 +6381,9 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)':
+  '@base-org/account@2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
-      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@coinbase/cdp-sdk': 1.62.0(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@noble/hashes': 1.4.0
       clsx: 1.2.1
       eventemitter3: 5.0.1
@@ -6596,7 +6584,7 @@ snapshots:
       human-id: 4.2.1
       prettier: 2.8.8
 
-  '@coinbase/cdp-sdk@1.62.0(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@coinbase/cdp-sdk@1.62.0(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@solana-program/system': 0.16.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))
       '@solana-program/token': 0.16.1(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))
@@ -6611,10 +6599,10 @@ snapshots:
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       zod: 3.25.76
     optionalDependencies:
-      '@x402/core': 2.31.0
-      '@x402/evm': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/extensions': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/svm': 2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
+      '@x402/core': 2.34.0
+      '@x402/evm': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/extensions': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/svm': 2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
     transitivePeerDependencies:
       - bufferutil
       - debug
@@ -7367,30 +7355,30 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@next/env@16.4.5': {}
+  '@next/env@16.4.6': {}
 
-  '@next/swc-darwin-arm64@16.4.5':
+  '@next/swc-darwin-arm64@16.4.6':
     optional: true
 
-  '@next/swc-darwin-x64@16.4.5':
+  '@next/swc-darwin-x64@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.4.5':
+  '@next/swc-linux-arm64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.4.5':
+  '@next/swc-linux-arm64-musl@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.4.5':
+  '@next/swc-linux-x64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.4.5':
+  '@next/swc-linux-x64-musl@16.4.6':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.4.5':
+  '@next/swc-win32-arm64-msvc@16.4.6':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.4.5':
+  '@next/swc-win32-x64-msvc@16.4.6':
     optional: true
 
   '@noble/ciphers@1.2.0': {}
@@ -9360,7 +9348,7 @@ snapshots:
 
   '@vitest/spy@5.1.0': {}
 
-  '@wagmi/connectors@5.11.2(4e05103c3fa057918891890ecb56312f)':
+  '@wagmi/connectors@5.11.2(857c85f595c0ba383d8d55d05bfe847c)':
     dependencies:
       '@base-org/account': 1.1.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -9368,10 +9356,10 @@ snapshots:
       '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
+      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
     optionalDependencies:
       typescript: 5.9.3
@@ -9410,7 +9398,7 @@ snapshots:
       - zod
     optional: true
 
-  '@wagmi/connectors@5.11.2(573776db4aa72a999abf6c56ee347b6b)':
+  '@wagmi/connectors@5.11.2(af9f0b0ae408be47515ae09e63a6c022)':
     dependencies:
       '@base-org/account': 1.1.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -9418,10 +9406,10 @@ snapshots:
       '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
+      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
     optionalDependencies:
       typescript: 5.9.3
@@ -9459,7 +9447,7 @@ snapshots:
       - wagmi
       - zod
 
-  '@wagmi/connectors@5.11.2(cd21c5ca3d550a8b5958cefde37941e7)':
+  '@wagmi/connectors@5.11.2(ea4443eea081df7ba148b9df82956536)':
     dependencies:
       '@base-org/account': 1.1.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
       '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
@@ -9467,59 +9455,10 @@ snapshots:
       '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
-      '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76))
-      viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    optionalDependencies:
-      typescript: 5.9.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@tanstack/react-query'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - immer
-      - ioredis
-      - mppx
-      - preact-render-to-string
-      - react
-      - supports-color
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - wagmi
-      - zod
-
-  '@wagmi/connectors@6.2.0(2ca2ccdc3d98bd33d59fe33c29b802fb)':
-    dependencies:
-      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@gemini-wallet/core': 0.3.2(viem@2.57.19)
-      '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
-      '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76))
+      porto: 0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76))
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     optionalDependencies:
       typescript: 5.9.3
@@ -9541,25 +9480,15 @@ snapshots:
       - '@vercel/blob'
       - '@vercel/functions'
       - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
       - aws4fetch
       - bufferutil
       - db0
-      - debug
       - encoding
-      - expo-auth-session
-      - expo-crypto
-      - expo-web-browser
-      - fastestsmallesttextencoderdecoder
       - immer
       - ioredis
       - mppx
       - preact-render-to-string
       - react
-      - react-native
       - supports-color
       - uploadthing
       - use-sync-external-store
@@ -9567,9 +9496,9 @@ snapshots:
       - wagmi
       - zod
 
-  '@wagmi/connectors@6.2.0(5fb1b1ca3b836ffe2b6672e8823b1d9a)':
+  '@wagmi/connectors@6.2.0(48348f3d08085deda98ceea317842068)':
     dependencies:
-      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
+      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@gemini-wallet/core': 0.3.2(viem@2.57.19)
       '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -9578,7 +9507,7 @@ snapshots:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
+      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
     optionalDependencies:
       typescript: 5.9.3
@@ -9626,9 +9555,9 @@ snapshots:
       - wagmi
       - zod
 
-  '@wagmi/connectors@6.2.0(d973358c51c3f7323d077e53cb71ea0b)':
+  '@wagmi/connectors@6.2.0(80292630b7af63ec68249f51c435fe74)':
     dependencies:
-      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
+      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@gemini-wallet/core': 0.3.2(viem@2.57.19)
       '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -9637,7 +9566,7 @@ snapshots:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
+      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7))
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
     optionalDependencies:
       typescript: 5.9.3
@@ -9686,20 +9615,64 @@ snapshots:
       - zod
     optional: true
 
-  '@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)':
+  '@wagmi/connectors@6.2.0(a97fafcc666857efcded228ffe1a236c)':
     dependencies:
-      eventemitter3: 5.0.1
-      mipd: 0.0.7(typescript@5.9.3)
-      viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      zustand: 5.0.0(@types/react@19.2.15)(react@19.2.6)(use-sync-external-store@1.4.0(react@19.2.6))
+      '@base-org/account': 2.4.0(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
+      '@coinbase/wallet-sdk': 4.3.6(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(zod@3.25.76)
+      '@gemini-wallet/core': 0.3.2(viem@2.57.19)
+      '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
+      '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
+      '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.2.15)(bufferutil@4.2.0)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
+      cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
+      porto: 0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76))
+      viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     optionalDependencies:
-      '@tanstack/query-core': 5.107.1
       typescript: 5.9.3
     transitivePeerDependencies:
+      - '@azure/app-configuration'
+      - '@azure/cosmos'
+      - '@azure/data-tables'
+      - '@azure/identity'
+      - '@azure/keyvault-secrets'
+      - '@azure/storage-blob'
+      - '@capacitor/preferences'
+      - '@deno/kv'
+      - '@netlify/blobs'
+      - '@planetscale/database'
+      - '@react-native-async-storage/async-storage'
+      - '@tanstack/react-query'
       - '@types/react'
+      - '@upstash/redis'
+      - '@vercel/blob'
+      - '@vercel/functions'
+      - '@vercel/kv'
+      - '@x402/core'
+      - '@x402/evm'
+      - '@x402/extensions'
+      - '@x402/svm'
+      - aws4fetch
+      - bufferutil
+      - db0
+      - debug
+      - encoding
+      - expo-auth-session
+      - expo-crypto
+      - expo-web-browser
+      - fastestsmallesttextencoderdecoder
       - immer
+      - ioredis
+      - mppx
+      - preact-render-to-string
       - react
+      - react-native
+      - supports-color
+      - uploadthing
       - use-sync-external-store
+      - utf-8-validate
+      - wagmi
+      - zod
 
   '@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)':
     dependencies:
@@ -10651,20 +10624,20 @@ snapshots:
 
   '@walletconnect/window-metadata@1.0.0':
     dependencies:
-      '@walletconnect/window-getters': 1.0.0
+      '@walletconnect/window-getters': 1.0.1
 
   '@walletconnect/window-metadata@1.0.1':
     dependencies:
       '@walletconnect/window-getters': 1.0.1
       tslib: 1.14.1
 
-  '@x402/core@2.31.0':
+  '@x402/core@2.34.0':
     dependencies:
       zod: 4.6.7
 
-  '@x402/evm@2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/evm@2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
@@ -10673,13 +10646,13 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/express@2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/express@2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
-      '@x402/core': 2.31.0
-      '@x402/extensions': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/core': 2.34.0
+      '@x402/extensions': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       express: 5.3.0
     optionalDependencies:
-      '@x402/paywall': 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
+      '@x402/paywall': 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - ethers
@@ -10687,12 +10660,12 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/extensions@2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/extensions@2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@noble/curves': 1.9.7
       '@scure/base': 1.2.6
       '@signinwithethereum/siwe': 4.2.0(viem@2.57.19)
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
       ajv: 8.20.0
       jose: 5.10.0
       tweetnacl: 1.0.3
@@ -10705,13 +10678,13 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/fastify@2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/fastify@2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(fastify@5.12.6)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
-      '@x402/core': 2.31.0
-      '@x402/extensions': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/core': 2.34.0
+      '@x402/extensions': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       fastify: 5.12.6
     optionalDependencies:
-      '@x402/paywall': 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
+      '@x402/paywall': 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - ethers
@@ -10719,13 +10692,13 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/hono@2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/hono@2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
-      '@x402/core': 2.31.0
-      '@x402/extensions': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/core': 2.34.0
+      '@x402/extensions': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
       hono: 4.13.13
     optionalDependencies:
-      '@x402/paywall': 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
+      '@x402/paywall': 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - ethers
@@ -10733,13 +10706,13 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/next@2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/next@2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
-      '@x402/core': 2.31.0
-      '@x402/extensions': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      next: 16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@x402/core': 2.34.0
+      '@x402/extensions': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      next: 16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     optionalDependencies:
-      '@x402/paywall': 2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
+      '@x402/paywall': 2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - ethers
@@ -10747,7 +10720,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/paywall@2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@3.25.76)':
+  '@x402/paywall@2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@3.25.76)':
     dependencies:
       '@algorandfoundation/algokit-utils': 10.0.0-alpha.46
       '@blockshake/defly-connect': 1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -10761,18 +10734,18 @@ snapshots:
       '@solana/wallet-standard-features': 1.5.0
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       '@txnlab/use-wallet': 4.6.0(@blockshake/defly-connect@1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10))(@perawallet/connect@1.10.1(algosdk@3.9.0))(@walletconnect/sign-client@2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76))(algosdk@3.9.0)(lute-connect@1.7.0)
-      '@wagmi/connectors': 5.11.2(cd21c5ca3d550a8b5958cefde37941e7)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/connectors': 5.11.2(ea4443eea081df7ba148b9df82956536)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@wallet-standard/app': 1.1.1
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
       '@walletconnect/sign-client': 2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
       lute-connect: 1.7.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
     transitivePeerDependencies:
       - '@agoralabs-sh/avm-web-provider'
       - '@azure/app-configuration'
@@ -10825,7 +10798,7 @@ snapshots:
       - ws
       - zod
 
-  '@x402/paywall@2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)':
+  '@x402/paywall@2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)':
     dependencies:
       '@algorandfoundation/algokit-utils': 10.0.0-alpha.46
       '@blockshake/defly-connect': 1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -10839,18 +10812,18 @@ snapshots:
       '@solana/wallet-standard-features': 1.5.0
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       '@txnlab/use-wallet': 4.6.0(@blockshake/defly-connect@1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10))(@perawallet/connect@1.10.1(algosdk@3.9.0))(@walletconnect/sign-client@2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7))(algosdk@3.9.0)(lute-connect@1.7.0)
-      '@wagmi/connectors': 5.11.2(573776db4aa72a999abf6c56ee347b6b)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/connectors': 5.11.2(af9f0b0ae408be47515ae09e63a6c022)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@wallet-standard/app': 1.1.1
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
       '@walletconnect/sign-client': 2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
       lute-connect: 1.7.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@agoralabs-sh/avm-web-provider'
       - '@azure/app-configuration'
@@ -10903,7 +10876,7 @@ snapshots:
       - ws
       - zod
 
-  '@x402/paywall@2.31.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)':
+  '@x402/paywall@2.34.0(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(algosdk@3.9.0)(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(utf-8-validate@5.0.10)(ws@8.21.3(bufferutil@4.2.0)(utf-8-validate@5.0.10))(zod@4.6.7)':
     dependencies:
       '@algorandfoundation/algokit-utils': 10.0.0-alpha.46
       '@blockshake/defly-connect': 1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -10917,18 +10890,18 @@ snapshots:
       '@solana/wallet-standard-features': 1.5.0
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       '@txnlab/use-wallet': 4.6.0(@blockshake/defly-connect@1.2.1(algosdk@3.9.0)(bufferutil@4.2.0)(utf-8-validate@5.0.10))(@perawallet/connect@1.10.1(algosdk@3.9.0))(@walletconnect/sign-client@2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7))(algosdk@3.9.0)(lute-connect@1.7.0)
-      '@wagmi/connectors': 5.11.2(4e05103c3fa057918891890ecb56312f)
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/connectors': 5.11.2(857c85f595c0ba383d8d55d05bfe847c)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       '@wallet-standard/app': 1.1.1
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
       '@walletconnect/sign-client': 2.26.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
       lute-connect: 1.7.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
       viem: 2.57.19(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@agoralabs-sh/avm-web-provider'
       - '@azure/app-configuration'
@@ -10982,7 +10955,7 @@ snapshots:
       - zod
     optional: true
 
-  '@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)':
+  '@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)':
     dependencies:
       '@noble/hashes': 1.8.0
       '@solana-program/compute-budget': 0.18.1(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))
@@ -10990,7 +10963,7 @@ snapshots:
       '@solana-program/token-2022': 0.16.1(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))
       '@solana/kit': 8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@solana/program-client-core': 8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
-      '@x402/core': 2.31.0
+      '@x402/core': 2.34.0
     transitivePeerDependencies:
       - '@solana/sysvars'
       - '@solana/zk-sdk'
@@ -12521,7 +12494,7 @@ snapshots:
       pkg-types: 1.3.1
       ufo: 1.6.4
 
-  mppx@0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@3.25.76))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19):
+  mppx@0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@3.25.76))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19):
     dependencies:
       ox: 0.14.65(typescript@5.9.3)(zod@4.6.7)
       structured-headers: 2.1.0
@@ -12529,19 +12502,19 @@ snapshots:
       zod: 4.6.7
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.2(zod@3.25.76)
-      '@x402/core': 2.31.0
-      '@x402/evm': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/express': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/hono': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/next': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/core': 2.34.0
+      '@x402/evm': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/express': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/hono': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/next': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
       express: 5.3.0
       hono: 4.13.13
-      next: 16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      next: 16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     transitivePeerDependencies:
       - typescript
     optional: true
 
-  mppx@0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19):
+  mppx@0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19):
     dependencies:
       ox: 0.14.65(typescript@5.9.3)(zod@4.6.7)
       structured-headers: 2.1.0
@@ -12549,14 +12522,14 @@ snapshots:
       zod: 4.6.7
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
-      '@x402/core': 2.31.0
-      '@x402/evm': 2.31.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/express': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/hono': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@x402/next': 2.31.0(@x402/paywall@2.31.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/core': 2.34.0
+      '@x402/evm': 2.34.0(bufferutil@4.2.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/express': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(express@5.3.0)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/hono': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(hono@4.13.13)(mppx@0.22.14)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/next': 2.34.0(@x402/paywall@2.34.0)(bufferutil@4.2.0)(mppx@0.22.14)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(utf-8-validate@5.0.10)
       express: 5.3.0
       hono: 4.13.13
-      next: 16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      next: 16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     transitivePeerDependencies:
       - typescript
 
@@ -12609,9 +12582,9 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
-      '@next/env': 16.4.5
+      '@next/env': 16.4.6
       '@swc/helpers': 0.5.23
       baseline-browser-mapping: 2.11.38
       caniuse-lite: 1.0.30001826
@@ -12620,14 +12593,14 @@ snapshots:
       react-dom: 19.2.6(react@19.2.6)
       styled-jsx: 5.1.6(react@19.2.6)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.4.5
-      '@next/swc-darwin-x64': 16.4.5
-      '@next/swc-linux-arm64-gnu': 16.4.5
-      '@next/swc-linux-arm64-musl': 16.4.5
-      '@next/swc-linux-x64-gnu': 16.4.5
-      '@next/swc-linux-x64-musl': 16.4.5
-      '@next/swc-win32-arm64-msvc': 16.4.5
-      '@next/swc-win32-x64-msvc': 16.4.5
+      '@next/swc-darwin-arm64': 16.4.6
+      '@next/swc-darwin-x64': 16.4.6
+      '@next/swc-linux-arm64-gnu': 16.4.6
+      '@next/swc-linux-arm64-musl': 16.4.6
+      '@next/swc-linux-x64-gnu': 16.4.6
+      '@next/swc-linux-x64-musl': 16.4.6
+      '@next/swc-win32-arm64-msvc': 16.4.6
+      '@next/swc-win32-x64-msvc': 16.4.6
       sharp: 0.35.5(@types/node@24.13.3)
     transitivePeerDependencies:
       - '@babel/core'
@@ -12966,9 +12939,9 @@ snapshots:
 
   pony-cause@2.1.11: {}
 
-  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)):
+  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)):
     dependencies:
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
       idb-keyval: 6.3.0
       mipd: 0.0.7(typescript@5.9.3)
@@ -12980,15 +12953,15 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
     transitivePeerDependencies:
       - '@types/react'
       - immer
       - use-sync-external-store
 
-  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
+  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
     dependencies:
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
       idb-keyval: 6.3.0
       mipd: 0.0.7(typescript@5.9.3)
@@ -13000,15 +12973,15 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@types/react'
       - immer
       - use-sync-external-store
 
-  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
+  porto@0.2.19(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
     dependencies:
-      '@wagmi/core': 2.21.2(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
+      '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
       idb-keyval: 6.3.0
       mipd: 0.0.7(typescript@5.9.3)
@@ -13020,14 +12993,14 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@types/react'
       - immer
       - use-sync-external-store
     optional: true
 
-  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)):
+  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)):
     dependencies:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
@@ -13041,13 +13014,13 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76)
     transitivePeerDependencies:
       - '@types/react'
       - immer
       - use-sync-external-store
 
-  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
+  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
     dependencies:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
@@ -13061,13 +13034,13 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@types/react'
       - immer
       - use-sync-external-store
 
-  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
+  porto@0.2.35(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@wagmi/core@2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19))(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)(wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)):
     dependencies:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       hono: 4.13.13
@@ -13081,7 +13054,7 @@ snapshots:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
       react: 19.2.6
       typescript: 5.9.3
-      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
+      wagmi: 2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@types/react'
       - immer
@@ -13881,7 +13854,7 @@ snapshots:
       ox: 0.14.65(typescript@5.9.3)(zod@3.22.4)
       ws: 8.21.0(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     optionalDependencies:
-      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       typescript: 5.9.3
     transitivePeerDependencies:
       - bufferutil
@@ -13899,7 +13872,7 @@ snapshots:
       ox: 0.14.65(typescript@5.9.3)(zod@3.25.76)
       ws: 8.21.0(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     optionalDependencies:
-      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@3.25.76))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@3.25.76))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       typescript: 5.9.3
     transitivePeerDependencies:
       - bufferutil
@@ -13917,7 +13890,7 @@ snapshots:
       ox: 0.14.65(typescript@5.9.3)(zod@4.6.7)
       ws: 8.21.0(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     optionalDependencies:
-      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/express@2.31.0)(@x402/hono@2.31.0)(@x402/next@2.31.0)(express@5.3.0)(hono@4.13.13)(next@16.4.5(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
+      mppx: 0.22.14(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/express@2.34.0)(@x402/hono@2.34.0)(@x402/next@2.34.0)(express@5.3.0)(hono@4.13.13)(next@16.4.6(@types/node@24.13.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(typescript@5.9.3)(viem@2.57.19)
       typescript: 5.9.3
     transitivePeerDependencies:
       - bufferutil
@@ -13998,10 +13971,10 @@ snapshots:
 
   vlq@2.0.4: {}
 
-  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76):
+  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@3.25.76):
     dependencies:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
-      '@wagmi/connectors': 6.2.0(2ca2ccdc3d98bd33d59fe33c29b802fb)
+      '@wagmi/connectors': 6.2.0(a97fafcc666857efcded228ffe1a236c)
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       react: 19.2.6
       use-sync-external-store: 1.4.0(react@19.2.6)
@@ -14049,10 +14022,10 @@ snapshots:
       - utf-8-validate
       - zod
 
-  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/extensions@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7):
+  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/extensions@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7):
     dependencies:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
-      '@wagmi/connectors': 6.2.0(5fb1b1ca3b836ffe2b6672e8823b1d9a)
+      '@wagmi/connectors': 6.2.0(48348f3d08085deda98ceea317842068)
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       react: 19.2.6
       use-sync-external-store: 1.4.0(react@19.2.6)
@@ -14100,10 +14073,10 @@ snapshots:
       - utf-8-validate
       - zod
 
-  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.31.0)(@x402/evm@2.31.0)(@x402/svm@2.31.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7):
+  wagmi@2.19.5(@tanstack/query-core@5.107.1)(@tanstack/react-query@5.107.1(@types/react@19.2.15)(react@19.2.6))(@types/react@19.2.15)(@x402/core@2.34.0)(@x402/evm@2.34.0)(@x402/svm@2.34.0(@solana/kit@8.6.0(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10))(@solana/sysvars@8.6.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3))(bufferutil@4.2.0)(fastestsmallesttextencoderdecoder@1.0.22)(mppx@0.22.14)(react@19.2.6)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.19)(zod@4.6.7):
     dependencies:
       '@tanstack/react-query': 5.107.1(@types/react@19.2.15)(react@19.2.6)
-      '@wagmi/connectors': 6.2.0(d973358c51c3f7323d077e53cb71ea0b)
+      '@wagmi/connectors': 6.2.0(80292630b7af63ec68249f51c435fe74)
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.107.1)(@types/react@19.2.15)(react@19.2.6)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.6))(viem@2.57.19)
       react: 19.2.6
       use-sync-external-store: 1.4.0(react@19.2.6)

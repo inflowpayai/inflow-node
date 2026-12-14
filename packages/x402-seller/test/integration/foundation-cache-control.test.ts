@@ -129,11 +129,32 @@ function paymentHeader(challenge: ObservedResponse): Record<string, string> {
   };
 }
 
-async function createExpressHarness(outcome: FacilitatorOutcome): Promise<AdapterHarness> {
+async function createExpressHarness(outcome: FacilitatorOutcome, onSettle?: () => void): Promise<AdapterHarness> {
   const { routes, registrations } = await createComposition();
   const app = express();
-  app.use(expressPaymentMiddleware(routes, [facilitator(outcome)], registrations));
+  const provider = facilitator(outcome);
+  const settle = provider.settle.bind(provider);
+  app.use(
+    expressPaymentMiddleware(
+      routes,
+      [
+        {
+          ...provider,
+          settle: (...args) => {
+            onSettle?.();
+            return settle(...args);
+          },
+        },
+      ],
+      registrations,
+    ),
+  );
   app.get(RESOURCE_PATH, (_request, response) => {
+    if (onSettle !== undefined) {
+      response.writeHead(422).end();
+      return;
+    }
+    response.setHeader('Content-Disposition', 'attachment; filename=report.json');
     response.setHeader('Cache-Control', 'max-age=60');
     response.json({ ok: true });
   });
@@ -169,6 +190,7 @@ async function createFastifyHarness(outcome: FacilitatorOutcome): Promise<Adapte
   const app = Fastify();
   fastifyPaymentMiddleware(app, routes, [facilitator(outcome)], registrations);
   app.get(RESOURCE_PATH, async (_request, reply) => {
+    reply.header('Content-Disposition', 'attachment; filename=report.json');
     reply.header('Cache-Control', 'max-age=60');
     return { ok: true };
   });
@@ -195,11 +217,12 @@ async function createFastifyHarness(outcome: FacilitatorOutcome): Promise<Adapte
   };
 }
 
-async function createHonoHarness(outcome: FacilitatorOutcome): Promise<AdapterHarness> {
+async function createHonoHarness(outcome: FacilitatorOutcome, empty = false): Promise<AdapterHarness> {
   const { routes, registrations } = await createComposition();
   const app = new Hono();
   app.use('*', honoPaymentMiddleware(routes, [facilitator(outcome)], registrations));
   app.get(RESOURCE_PATH, (context) => {
+    if (empty) return context.body(null, 204);
     context.header('Cache-Control', 'max-age=60');
     return context.json({ ok: true });
   });
@@ -274,6 +297,32 @@ const ADAPTERS: AdapterCase[] = [
   },
 ];
 
+it('preserves an Express writeHead error without returning a payment receipt', async () => {
+  const settle = vi.fn();
+  const harness = await createExpressHarness('success', settle);
+  try {
+    const response = await harness.request({ headers: paymentHeader(await harness.request()) });
+    expect(response.status).toBe(422);
+    expect(settle).not.toHaveBeenCalled();
+    expect(response.headers.has('payment-response')).toBe(false);
+  } finally {
+    await harness.close();
+  }
+});
+
+it('keeps the receipt on a successful Hono response without a body', async () => {
+  const harness = await createHonoHarness('success', true);
+  try {
+    const response = await harness.request({ headers: paymentHeader(await harness.request()) });
+    expect(response.status).toBe(204);
+    const receipt = response.headers.get('payment-response');
+    if (receipt === null) throw new Error('Expected PAYMENT-RESPONSE header');
+    expect(decodePaymentResponseHeader(receipt).success).toBe(true);
+  } finally {
+    await harness.close();
+  }
+});
+
 describe.each(ADAPTERS)('$name seller integration', ({ create, createSuccess, hasDownstreamHandler }) => {
   it('marks an unpaid 402 challenge as no-store', async () => {
     const harness = await create('success');
@@ -315,6 +364,7 @@ describe.each(ADAPTERS)('$name seller integration', ({ create, createSuccess, ha
         errorReason: 'settlement_failed',
       });
       expect(response.headers.get('cache-control')).toBe('no-store');
+      expect(response.headers.has('content-disposition')).toBe(false);
     } finally {
       await harness.close();
     }

@@ -791,6 +791,47 @@ describe('Circle Gateway routing', () => {
   );
 });
 
+describe('managed offer validation', () => {
+  const network = 'solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1';
+  const ordinary = { ...EVM_REQ, network, asset: '4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU', extra: {} };
+
+  it.each([{ splits: [{ payTo: 'recipient', amount: '1' }] }, { splits: 'invalid' }, { ataCreationRequired: true }])(
+    'skips %j before managed approval and selects an ordinary offer',
+    async (extra) => {
+      const post = vi.fn(() => HttpResponse.error());
+      server.use(
+        http.get(`${PROD_BASE}/v1/transactions/x402-supported`, () =>
+          HttpResponse.json({ kinds: [{ scheme: 'exact', network, x402Version: 2 }] }),
+        ),
+        http.post(`${PROD_BASE}/v1/transactions/x402`, post),
+      );
+      const signer = await createInflowSigner({ apiKey: 'sk_test' });
+      const client = new InflowClient(signer);
+      const blocked = { ...ordinary, extra };
+      const unsplit = { ...ordinary, extra: { splits: [], ataCreationRequired: false } };
+      const required = paymentRequired([blocked, unsplit]);
+      expect(await client.selectInflowRequirement(required)).toEqual(unsplit);
+      await expect(client.prepareInflowPayment(blocked, required)).rejects.toBeInstanceOf(X402AdapterRoutingError);
+      await expect(signer.sign(blocked, required)).rejects.toThrow('do not support split transfers');
+      expect(post).not.toHaveBeenCalled();
+    },
+  );
+
+  it.each([undefined, 123])('skips a managed offer with malformed asset %s', async (asset) => {
+    installSupported();
+    const post = vi.fn(() => HttpResponse.error());
+    server.use(http.post(`${PROD_BASE}/v1/transactions/x402`, post));
+    const signer = await createInflowSigner({ apiKey: 'sk_test' });
+    const client = new InflowClient(signer);
+    // A remote 402 can carry an asset of the wrong type despite the SDK wire type.
+    const malformed = JSON.parse(JSON.stringify({ ...INFLOW_REQ, asset })) as PaymentRequirements;
+    const required = paymentRequired([malformed, INFLOW_REQ]);
+    expect(await client.selectInflowRequirement(required)).toEqual(INFLOW_REQ);
+    await expect(signer.prepare(malformed, required)).rejects.toThrow('missing asset');
+    expect(post).not.toHaveBeenCalled();
+  });
+});
+
 describe('upfront external signing', () => {
   it('retains upfront requirements through the real foundation EIP-3009 signer', async () => {
     server.use(http.get(`${PROD_BASE}/v1/transactions/x402-supported`, () => HttpResponse.json({ kinds: [] })));
