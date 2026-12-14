@@ -13,10 +13,10 @@
   "dependencies": {
     "@inflowpayai/x402": "workspace:^",
     "@inflowpayai/x402-seller": "workspace:^",
-    "@x402/core": "^2.31.0",
-    "@x402/next": "^2.31.0",
+    "@x402/core": "^2.34.0",
+    "@x402/next": "^2.34.0",
     "dotenv": "^16.6.1",
-    "next": "~16.4.5"
+    "next": "~16.4.6"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",

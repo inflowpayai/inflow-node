@@ -11,7 +11,8 @@ import { http, HttpResponse } from 'msw';
 import { setupServer } from 'msw/node';
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 
-import { createInflowClient } from '../../src/index.js';
+import { createInflowClient, X402AdapterRoutingError } from '../../src/index.js';
+import { createInflowSigner } from '../../src/signer.js';
 
 const network = 'solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1';
 const rpcUrl = 'https://solana.example';
@@ -20,7 +21,7 @@ beforeAll(() => service.listen({ onUnhandledRequest: 'error' }));
 afterEach(() => service.resetHandlers());
 afterAll(() => service.close());
 
-async function setup(advertised: unknown, supported?: readonly (0 | 1)[]) {
+async function setup(advertised: unknown, supported?: readonly (0 | 1)[], managed = false) {
   const signer = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(1));
   const feePayer = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(2));
   const signTransactions = vi.fn(signer.signTransactions);
@@ -49,7 +50,9 @@ async function setup(advertised: unknown, supported?: readonly (0 | 1)[]) {
     });
   });
   service.use(
-    http.get('https://api.inflowpay.ai/v1/transactions/x402-supported', () => HttpResponse.json({ kinds: [] })),
+    http.get('https://api.inflowpay.ai/v1/transactions/x402-supported', () =>
+      HttpResponse.json({ kinds: managed ? [{ scheme: 'exact', network, x402Version: 2 }] : [] }),
+    ),
     http.post(rpcUrl, ({ request }) => rpc(request)),
   );
   const client = await createInflowClient({ apiKey: 'synthetic' });
@@ -84,6 +87,34 @@ async function setup(advertised: unknown, supported?: readonly (0 | 1)[]) {
 }
 
 describe('external Solana signing through InflowClient', () => {
+  it.each([0, 1])('signs version %s split offers externally without requesting managed approval', async (version) => {
+    const { client, required, signer, feePayer, signTransactions } = await setup([version], undefined, true);
+    const post = vi.fn(() => HttpResponse.error());
+    service.use(http.post('https://api.inflowpay.ai/v1/transactions/x402', post));
+    const accepted = required.accepts[0];
+    if (accepted === undefined) throw new Error('Missing offer');
+    const split = { ...accepted, extra: { ...accepted.extra, splits: [{ payTo: signer.address, amount: '1000' }] } };
+    const offers = { ...required, accepts: [split] };
+    const managed = await createInflowSigner({ apiKey: 'synthetic' });
+    expect(managed.supports(split)).toBe(false);
+    await expect(managed.prepare(split, offers)).rejects.toBeInstanceOf(X402AdapterRoutingError);
+    expect(await client.selectInflowRequirement(offers)).toBeNull();
+    const payment = await client.createPaymentPayload(offers);
+    expect(payment.accepted).toEqual(split);
+    const wire = payment.payload['transaction'];
+    if (typeof wire !== 'string') throw new Error('Missing signed transaction');
+    const transaction = getTransactionDecoder().decode(Buffer.from(wire, 'base64'));
+    expect(getCompiledTransactionMessageDecoder().decode(transaction.messageBytes).version).toBe(version);
+    const signature = transaction.signatures[signer.address];
+    if (signature == null) throw new Error('Missing buyer signature');
+    expect(
+      await verifySignature(await getPublicKeyFromAddress(signer.address), signature, transaction.messageBytes),
+    ).toBe(true);
+    expect(transaction.signatures[feePayer.address]).toBeNull();
+    expect(signTransactions).toHaveBeenCalledOnce();
+    expect(post).not.toHaveBeenCalled();
+  });
+
   it.each([
     { advertised: undefined, supported: undefined, expected: 0 },
     { advertised: [0], supported: undefined, expected: 0 },

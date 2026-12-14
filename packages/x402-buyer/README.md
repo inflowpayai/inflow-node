@@ -163,6 +163,9 @@ EIP-2612 sponsorship, use `@x402/evm` 2.27.0 or later and supply the network's `
 allowance reads. The seller must declare sponsorship for a compatible token; the foundation signs an exact-amount permit
 when allowance is insufficient.
 
+InFlow-managed Solana signing does not support offers that split a payment across recipients or require creating a
+recipient token account. Register a compatible external-wallet scheme to pay those offers.
+
 ### External-wallet spending controls
 
 The foundation's `@x402/core` client applies two defaults before an external signer creates a payment:
