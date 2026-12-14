@@ -37,7 +37,7 @@
   },
   "license": "MIT",
   "peerDependencies": {
-    "mppx": "^0.18.1"
+    "mppx": "^0.22.14"
   },
   "peerDependenciesMeta": {
     "mppx": {
@@ -47,7 +47,7 @@
   "devDependencies": {
     "@inflowpayai/mpp-internal": "workspace:*",
     "@vitest/coverage-v8": "^5.1.0",
-    "mppx": "^0.18.1",
+    "mppx": "^0.22.14",
     "msw": "^2.15.0"
   },
   "publishConfig": {

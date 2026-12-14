@@ -78,6 +78,9 @@ handling, preserves ordinary payment challenges, and renders errors with status 
 without `WWW-Authenticate`. The same transport option works with mppx's Express and Hono factories. It is an HTTP
 transport, not an MCP transport.
 
+For routes using `requiresAuth: true`, pass it to both `Mppx.create` and `paymentHttpTransport` so the transport reads
+the payment credential from `Payment-Authorization` and leaves application authentication in `Authorization`.
+
 The mppx default HTTP transport attaches a payment challenge even to a 500 error. `paymentHttpTransport` corrects that
 response behavior without replacing the payment middleware. Applications importing mppx directly must also pass this
 option; importing an InFlow payment method alone does not replace their transport.

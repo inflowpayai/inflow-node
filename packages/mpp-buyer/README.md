@@ -18,11 +18,9 @@ missing. `@inflowpayai/mpp` comes along as a normal dependency.
 
 ## Credential header validation
 
-Payment challenges select `Authorization` by omitting `header`, or select `Payment-Authorization` explicitly. The buyer
-rejects other explicit values before requesting a payment. The native mppx parser erases explicit
-`header="Authorization"` before the buyer sees it, so automatic HTTP calls cannot reject that value here.
-[Upstream issue #1306](https://github.com/wevm/mppx/issues/1306) tracks that remaining parser limitation. Custom fields
-such as `X-Payment` are rejected by the buyer.
+Payment challenges select `Authorization` by omitting `header`, or select `Payment-Authorization` explicitly. Automatic
+HTTP and MCP clients skip offers with any other explicit value, including `header="Authorization"`. They can still pay a
+valid offer from the same response.
 
 ## Optional payment limits
 

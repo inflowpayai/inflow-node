@@ -68,7 +68,7 @@ The x402 packages publish under the `@inflowpayai` scope on npm and depend on `@
 | [`@inflowpayai/x402-seller`](./packages/x402-seller) | [![npm](https://img.shields.io/npm/v/@inflowpayai/x402-seller)](https://www.npmjs.com/package/@inflowpayai/x402-seller) | Facilitator client + seller client + `inflowAccepts` helper  |
 | [`@inflowpayai/x402-buyer`](./packages/x402-buyer)   | [![npm](https://img.shields.io/npm/v/@inflowpayai/x402-buyer)](https://www.npmjs.com/package/@inflowpayai/x402-buyer)   | `InflowClient` — foundation `x402Client` subclass for buyers |
 
-The **MPP** packages publish under the same scope but declare [`mppx`](https://github.com/wevm/mppx)`@^0.8.17` as their
+The **MPP** packages publish under the same scope but declare [`mppx`](https://github.com/wevm/mppx)`@^0.22.14` as their
 peer instead of `@x402/core`:
 
 | Package                                            | npm                                                                                                                   | Role                                                              |

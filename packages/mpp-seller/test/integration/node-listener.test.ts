@@ -5,7 +5,13 @@ import { decode } from '@inflowpayai/mpp';
 import type { MppCredential } from '@inflowpayai/mpp';
 import { expect, it } from 'vitest';
 
-import { inflow, inflowChargesNodeListener, inflowSubscriptionsNodeListener, Mppx } from '../../src/index.js';
+import {
+  inflow,
+  inflowChargesNodeListener,
+  inflowSubscriptionsNodeListener,
+  Mppx,
+  paymentHttpTransport,
+} from '../../src/index.js';
 
 it.each([
   { intent: 'charge', requiresAuth: false },
@@ -96,7 +102,12 @@ it.each([
       },
     };
     const price = { amount: '1', currency: 'USDC' };
-    const framework = { secretKey: 'seller-binding-secret-at-least-32-bytes', realm: 'seller.test', requiresAuth };
+    const framework = {
+      secretKey: 'seller-binding-secret-at-least-32-bytes',
+      realm: 'seller.test',
+      requiresAuth,
+      transport: paymentHttpTransport({ requiresAuth }),
+    };
     const listener =
       intent === 'charge'
         ? inflowChargesNodeListener(Mppx.create({ ...framework, methods: [inflow(options)] }), [price])

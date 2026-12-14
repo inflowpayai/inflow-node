@@ -14,14 +14,18 @@ function platformRequest(init: RequestInit | undefined): { challenge: MppChallen
   return JSON.parse(init.body) as { challenge: MppChallenge; options: Record<string, unknown> };
 }
 
-async function fixture(outcome: 'success' | 'error' | 'disconnect' | 'reject' | 'repeat' = 'success', header?: string) {
-  const offers = ['first', 'second'].map((id): MppChallenge => ({
-    id,
+async function fixture(
+  outcome: 'success' | 'error' | 'disconnect' | 'reject' | 'repeat' = 'success',
+  header?: string,
+  firstOfferHeader = header,
+) {
+  const offers = [firstOfferHeader, header].map((offerHeader, index): MppChallenge => ({
+    id: index === 0 ? 'first' : 'second',
     realm: 'seller.test',
     method: 'inflow',
     intent: 'charge',
     request: encode({ amount: '1', currency: 'USD' }),
-    ...(header === undefined ? {} : { header }),
+    ...(offerHeader === undefined ? {} : { header: offerHeader }),
   }));
   const payments: string[] = [];
   const paths: string[] = [];
@@ -99,13 +103,28 @@ it.each(['Payment-Authorization', 'payment-authorization'])(
   },
 );
 
-it('rejects a custom credential header through the native transport before payment', async () => {
-  const f = await fixture('success', 'X-Payment');
+it.each(['Authorization', 'X-Payment'])(
+  'rejects explicit %s through the native transport before payment',
+  async (header) => {
+    const f = await fixture('success', header);
+    try {
+      const buyer = Mppx.create(f.config);
+      await expect(buyer.fetch(f.url)).rejects.toThrow('No method found for challenges');
+      expect(f.platform).not.toHaveBeenCalled();
+      expect(f.paths).toHaveLength(1);
+    } finally {
+      await f.close();
+    }
+  },
+);
+
+it('skips an invalid offer and pays the compatible offer on the same HTTP response', async () => {
+  const f = await fixture('success', undefined, 'Authorization');
   try {
     const buyer = Mppx.create(f.config);
-    await expect(buyer.fetch(f.url)).rejects.toThrow('No method found for challenges');
-    expect(f.platform).not.toHaveBeenCalled();
-    expect(f.paths).toHaveLength(1);
+    expect(await (await buyer.fetch(f.url)).text()).toBe('result');
+    expect(f.payments).toEqual(['second']);
+    expect(f.platform).toHaveBeenCalledTimes(1);
   } finally {
     await f.close();
   }
