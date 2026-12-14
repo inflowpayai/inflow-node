@@ -1,5 +1,14 @@
 # @inflowpayai/mpp
 
+## 0.14.0
+
+### Minor Changes
+
+- [#128](https://github.com/inflowpayai/inflow-node/pull/128)
+  [`15d7987`](https://github.com/inflowpayai/inflow-node/commit/15d7987cd70c03d165946243774df35a9116f7ce) Thanks
+  [@nkavian](https://github.com/nkavian)! - Require `mppx ^0.22.14`. The updated Buyer rejects challenges that
+  explicitly request the default `Authorization` header while allowing valid offers in the same response.
+
 ## 0.13.1
 
 ### Patch Changes

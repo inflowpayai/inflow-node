@@ -1,5 +1,14 @@
 # @inflowpayai/x402
 
+## 0.13.1
+
+### Patch Changes
+
+- [#130](https://github.com/inflowpayai/inflow-node/pull/130)
+  [`2394351`](https://github.com/inflowpayai/inflow-node/commit/23943514bf58d4b496d86189c57c9e0c38deb663) Thanks
+  [@nkavian](https://github.com/nkavian)! - Update the x402 foundation packages to 2.34.0. Keep Solana split and
+  recipient token-account creation offers out of managed signing while allowing external wallets to handle them.
+
 ## 0.13.0
 
 ### Minor Changes
