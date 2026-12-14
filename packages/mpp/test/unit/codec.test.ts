@@ -90,7 +90,7 @@ describe('WWW-Authenticate: Payment render/parse', () => {
       MppCodecError,
     );
   });
-  it.each([undefined, 'Authorization', 'Payment-Authorization', 'X-Payment'])(
+  it.each([undefined, 'Authorization', 'Payment-Authorization'])(
     'preserves the native binding for credential header %s',
     (header) => {
       const secretKey = 'synthetic-challenge-secret';

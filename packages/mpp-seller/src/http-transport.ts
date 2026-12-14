@@ -1,8 +1,8 @@
 import { Transport } from 'mppx/server';
 
 /** Pass to Mppx.create({ transport }) to return server failures without a payment challenge. */
-export function paymentHttpTransport(): Transport.Http {
-  const transport = Transport.http();
+export function paymentHttpTransport(options?: Parameters<typeof Transport.http>[0]): Transport.Http {
+  const transport = Transport.http(options);
   return {
     ...transport,
     respondChallenge(options) {

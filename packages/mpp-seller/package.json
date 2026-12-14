@@ -40,7 +40,7 @@
     "@inflowpayai/mpp": "workspace:^"
   },
   "peerDependencies": {
-    "mppx": "^0.18.1"
+    "mppx": "^0.22.14"
   },
   "peerDependenciesMeta": {
     "mppx": {
@@ -53,7 +53,7 @@
     "@vitest/coverage-v8": "^5.1.0",
     "express": "^5.3.0",
     "hono": "^4.13.7",
-    "mppx": "^0.18.1",
+    "mppx": "^0.22.14",
     "msw": "^2.15.0"
   },
   "publishConfig": {
