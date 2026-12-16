@@ -5,7 +5,14 @@ import { decodeCredential, encode, encodeCredential, MppClient, renderChallengeH
 import type { CardChargeRequest, CardPaymentOptions } from '@inflowpayai/mpp';
 import { expect, it, vi } from 'vitest';
 
-import { card, cardContextSchema, Mppx, MppPaymentCancelledError, MppPaymentFailedError } from '../../src/index.js';
+import {
+  Budget,
+  card,
+  cardContextSchema,
+  Mppx,
+  MppPaymentCancelledError,
+  MppPaymentFailedError,
+} from '../../src/index.js';
 
 const request: CardChargeRequest = {
   amount: '100',
@@ -40,6 +47,52 @@ const payload = {
 const credential = { challenge, payload, source: 'did:inflow:buyer' };
 const options: CardPaymentOptions = Object.freeze({
   merchant: Object.freeze({ name: 'External Seller', url: 'https://seller.example', countryCode: 'US' }),
+});
+
+it('reserves CARD cents across concurrent requests and releases a declined purchase', async () => {
+  let resolvePurchase: ((response: Response) => void) | undefined;
+  const pending = new Promise<Response>((resolve) => {
+    resolvePurchase = resolve;
+  });
+  const platform = vi
+    .fn<typeof globalThis.fetch>()
+    .mockReturnValueOnce(pending)
+    .mockResolvedValueOnce(Response.json({ state: 'ready', credential: encodeCredential(credential) }));
+  const method = card({ apiKey: 'synthetic', fetch: platform });
+  const budget = Budget.create({ total: { network: 'card', asset: 'usd', amount: 150n } });
+  const buyer = Mppx.create({
+    methods: [method],
+    polyfill: false,
+    authorize: budget,
+    fetch: (_input, init) =>
+      Promise.resolve(
+        new Headers(init?.headers).has('Authorization')
+          ? new Response('paid')
+          : new Response(null, { status: 402, headers: { 'WWW-Authenticate': renderChallengeHeader(challenge) } }),
+      ),
+  });
+  const purchase = () => buyer.fetch('https://seller.example/report', { context: options });
+  try {
+    const first = purchase();
+    await vi.waitFor(() => expect(platform).toHaveBeenCalledOnce());
+    expect(budget.reserved().amount).toBe(100n);
+    expect(budget.remaining().amount).toBe(50n);
+    await expect(purchase()).rejects.toMatchObject({ limit: 'budget', reason: 'amount' });
+    expect(platform).toHaveBeenCalledOnce();
+    resolvePurchase?.(
+      Response.json({ state: 'failed', problem: { type: 'declined', title: 'Declined', status: 403 } }),
+    );
+    await expect(first).rejects.toBeInstanceOf(MppPaymentFailedError);
+    expect(budget.reserved().amount).toBe(0n);
+    expect(budget.spent().amount).toBe(0n);
+    expect(budget.remaining().amount).toBe(150n);
+    expect(await (await purchase()).text()).toBe('paid');
+    expect(budget.reserved().amount).toBe(0n);
+    expect(budget.spent().amount).toBe(100n);
+    expect(budget.remaining().amount).toBe(50n);
+  } finally {
+    method.cleanup();
+  }
 });
 
 it.each([

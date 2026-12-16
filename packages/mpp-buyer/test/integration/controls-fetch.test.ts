@@ -3,15 +3,17 @@ import { createServer } from 'node:http';
 import { encode, encodeCredential, renderChallengeHeader } from '@inflowpayai/mpp';
 import { expect, it, vi } from 'vitest';
 
-import { card, inflow, Mppx, tempo } from '../../src/index.js';
+import { Budget, card, inflow, Mppx, tempo } from '../../src/index.js';
 
 it.each([
   ['inflow', 'permitted'],
   ['inflow', 'rejected'],
   ['inflow', 'default'],
+  ['inflow', 'authorize'],
   ['tempo', 'permitted'],
   ['tempo', 'rejected'],
   ['tempo', 'default'],
+  ['tempo', 'budget'],
 ] as const)('enforces %s limits through real MPP fetch: %s', async (kind, scenario) => {
   const paths: string[] = [];
   const challenge = {
@@ -60,7 +62,7 @@ it.each([
       ? inflow({
           apiKey: 'synthetic',
           baseUrl,
-          ...(scenario === 'default'
+          ...(scenario === 'default' || scenario === 'authorize'
             ? {}
             : {
                 currencies: ['USD'],
@@ -70,7 +72,7 @@ it.each([
       : tempo({
           apiKey: 'synthetic',
           baseUrl,
-          ...(scenario === 'default'
+          ...(scenario === 'default' || scenario === 'budget'
             ? {}
             : {
                 currencies: ['0x1111111111111111111111111111111111111111'],
@@ -79,8 +81,27 @@ it.each([
                 allowedChainIds: [4217],
               }),
         });
-  const client = Mppx.create({ methods: [method], polyfill: false, maxPaymentRetries: 1 });
+  const config = { methods: [method], polyfill: false, maxPaymentRetries: 1 };
   try {
+    if (scenario === 'authorize') {
+      const authorize = vi.fn<() => void>();
+      const client = Mppx.create({ ...config, authorize });
+      await expect(client.fetch(`${baseUrl}/paid`)).rejects.toThrow('not an atomic integer');
+      expect(authorize).not.toHaveBeenCalled();
+      expect(paths).toEqual(['/paid']);
+      return;
+    }
+    if (scenario === 'budget') {
+      const budget = Budget.create({
+        total: { network: 'eip155:4217', asset: '0x1111111111111111111111111111111111111111', amount: 2000000n },
+      });
+      const client = Mppx.create({ ...config, authorize: budget });
+      expect(await (await client.fetch(`${baseUrl}/paid`)).text()).toBe('paid');
+      expect(budget.spent().amount).toBe(1010000n);
+      expect(budget.remaining().amount).toBe(990000n);
+      return;
+    }
+    const client = Mppx.create(config);
     if (scenario === 'rejected') {
       await expect(client.fetch(`${baseUrl}/paid`)).rejects.toThrow();
       expect(paths).toEqual(['/paid']);

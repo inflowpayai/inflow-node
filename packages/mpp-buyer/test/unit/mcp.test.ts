@@ -4,7 +4,7 @@ import { encodeCredential, type MppChallenge } from '@inflowpayai/mpp';
 import { Challenge } from 'mppx';
 
 import { McpClient } from '../../src/mcp/index.js';
-import { inflow } from '../../src/index.js';
+import { Budget, inflow } from '../../src/index.js';
 
 describe('MCP client entrypoint', () => {
   it('re-exports the foundation MCP client without a local behavior fork', () => {
@@ -27,13 +27,14 @@ describe('MCP client entrypoint', () => {
     expect(result).toMatchObject({ content: [], receipt: undefined });
   });
 
-  it.each([false, true])('rejects unsupported headers without hiding a compatible MCP offer: %s', async (mixed) => {
+  const scenarios = ['unsupported', 'automatic', 'approve', 'decline', 'decimal-budget'] as const;
+  it.each(scenarios)('checks eligible MCP offers before payment: %s', async (scenario) => {
     const challenge = Challenge.from({
       id: 'valid',
       realm: 'seller.test',
       method: 'inflow',
       intent: 'charge',
-      request: { amount: '1', currency: 'USD' },
+      request: { amount: '1.01', currency: 'USD' },
     });
     const invalid = { ...challenge, id: 'invalid', header: 'Authorization' };
     const platform = vi.fn<typeof globalThis.fetch>((_input, init) => {
@@ -57,7 +58,11 @@ describe('MCP client entrypoint', () => {
       .mockResolvedValueOnce({
         isError: true,
         content: [],
-        _meta: { 'org.paymentauth/payment-required': { challenges: mixed ? [invalid, challenge] : [invalid] } },
+        _meta: {
+          'org.paymentauth/payment-required': {
+            challenges: scenario === 'unsupported' ? [invalid] : [invalid, challenge],
+          },
+        },
       })
       .mockResolvedValueOnce({
         isError: true,
@@ -70,19 +75,40 @@ describe('MCP client entrypoint', () => {
         },
       });
     try {
-      const client = McpClient.wrap({ callTool }, { methods: [method], requireHttps: false });
-      if (mixed) {
+      const onPaymentRequired = vi.fn(() => Promise.resolve(scenario !== 'decline'));
+      const budget = Budget.create({ total: { network: 'inflow', asset: 'USD', amount: 100n } });
+      const client = McpClient.wrap(
+        { callTool },
+        {
+          methods: [method],
+          requireHttps: false,
+          ...(scenario === 'decimal-budget' ? { authorize: budget } : {}),
+          ...(scenario === 'automatic' ? {} : { onPaymentRequired }),
+        },
+      );
+      if (scenario === 'automatic' || scenario === 'approve') {
         expect(await client.callTool({ name: 'paid-tool' })).toMatchObject({ isError: true });
         expect(platform).toHaveBeenCalledOnce();
         expect(callTool).toHaveBeenCalledTimes(2);
         expect(callTool.mock.calls[1]?.[0]).toMatchObject({
           _meta: { 'org.paymentauth/credential': { challenge: { id: 'valid' } } },
         });
+      } else if (scenario === 'decimal-budget') {
+        await expect(client.callTool({ name: 'paid-tool' })).rejects.toThrow('not an atomic integer');
+        expect(budget.spent().amount).toBe(0n);
+        expect(budget.reserved().amount).toBe(0n);
+        expect(platform).not.toHaveBeenCalled();
+        expect(callTool).toHaveBeenCalledOnce();
       } else {
-        await expect(client.callTool({ name: 'paid-tool' })).rejects.toThrow('No compatible payment method');
+        await expect(client.callTool({ name: 'paid-tool' })).rejects.toThrow(
+          scenario === 'decline' ? 'Payment declined.' : 'No compatible payment method',
+        );
         expect(platform).not.toHaveBeenCalled();
         expect(callTool).toHaveBeenCalledOnce();
       }
+      if (scenario === 'approve' || scenario === 'decline' || scenario === 'decimal-budget') {
+        expect(onPaymentRequired).toHaveBeenCalledExactlyOnceWith(challenge);
+      } else expect(onPaymentRequired).not.toHaveBeenCalled();
     } finally {
       method.cleanup();
     }
