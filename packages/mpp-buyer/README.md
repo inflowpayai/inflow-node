@@ -84,11 +84,47 @@ await result.text();
 retry. Custom fetch forwarding layers must preserve the returned object's symbol properties. The
 [manual buyer example](../../examples/mpp-buyer-manual) accepts `--inspect` to demonstrate this path.
 
+### Ask before paying over HTTP
+
+Use `onChallenge` to review the selected offer before requesting a credential. Return `false` to receive the unpaid
+`402` or `undefined` to continue through InFlow's approval process.
+
+```ts
+import { createInterface } from 'node:readline/promises';
+import { inflow, Mppx } from '@inflowpayai/mpp-buyer';
+
+const prompt = createInterface({ input: process.stdin, output: process.stdout });
+const buyer = Mppx.create({
+  methods: [inflow({ apiKey: 'YOUR_API_KEY', currencies: ['USD'], maxAmount: '5.00' })],
+  polyfill: false,
+  async onChallenge({ request }) {
+    const answer = await prompt.question(`Spend USD ${String(request['amount'])} on this report? [y/N] `);
+    return answer.trim().toLowerCase() === 'y' ? undefined : false;
+  },
+});
+
+try {
+  const response = await buyer.fetch('https://seller.example/report');
+  console.log(response.status);
+} finally {
+  prompt.close();
+}
+```
+
+This hook covers automatic fetch payments when no event handler supplies a credential. Manual credential creation does
+not call it. For MCP, use `onPaymentRequired` instead: return `true` to continue or `false` to decline. A subsequent
+`402` can prompt another decision. Polling a pending approval checks the same transaction.
+
 `maxPaymentRetries: 1` permits one paid attempt after the initial response. A failed paid request is not proof that
 payment failed. For a disconnected paid request, `fetch` throws the original transport error, while `onPaymentFailed`
 receives a native `Errors.PaymentOutcomeUnknownError` containing the challenge and credential. A paid `5xx` response is
 returned to the caller and also reports that uncertain outcome to the registered failure observer. Reconcile that
 payment before starting another one; do not log the credential. These paths do not automatically start another payment.
+
+### Charge budgets
+
+`Budget` and `Spend` are re-exported from `mppx/client`. Upstream spending controls require integer amounts and are
+compatible with CARD and Tempo charges. For the `inflow` payment method, use `maxAmount` and `onChallenge` instead.
 
 ## InFlow Account
 
@@ -114,10 +150,11 @@ authentication forms are mutually exclusive.
 - `tempoContextSchema` — the empty per-call context schema for Tempo charges.
 - `Mppx` (re-exported from `mppx/client`) and `Receipt` (from `mppx`) — a single import gives the foundation client and
   the InFlow methods.
+- [`Budget` and `Spend`](#charge-budgets) from `mppx/client` — track cumulative charges and read payment receipts.
 - `McpClient` from the optional `@inflowpayai/mpp-buyer/mcp` entrypoint — wraps an MCP SDK client in place so existing
   references handle payment-required tool results and errors. Install `@modelcontextprotocol/sdk` when using it.
-- `Discovery` (from `mppx/discovery`) — parses canonical `x-payment-info.offers[]` metadata and normalizes the legacy
-  flat discovery shape to a one-element offer array. Runtime `402` challenges remain authoritative.
+- `Discovery` (from `mppx/discovery`) — parses canonical `x-payment-info.offers[]` metadata and normalizes the flat
+  discovery shape to a one-element offer array. Runtime `402` challenges remain authoritative.
 - Types: `InflowBuyerParameters`, `FulfilOptions`, plus the core re-exports `Environment`, `InflowClientOptions` /
   `InflowAnonymousClientOptions` / `InflowBearerClientOptions`, `InflowPaymentOptions`, `MppCredential`.
 - Errors: `MppPaymentFailedError` (carries the server's `MppProblemDetail`), `MppPaymentExpiredError`,

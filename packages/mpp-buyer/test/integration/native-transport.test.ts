@@ -7,7 +7,7 @@ import { Errors } from 'mppx';
 import { Fetch } from 'mppx/client';
 import { expect, it, vi } from 'vitest';
 
-import { inflow, MppPaymentCancelledError, Mppx } from '../../src/index.js';
+import { Budget, inflow, MppPaymentCancelledError, Mppx, Spend } from '../../src/index.js';
 
 function platformRequest(init: RequestInit | undefined): { challenge: MppChallenge; options: Record<string, unknown> } {
   if (typeof init?.body !== 'string') throw new Error('Expected a JSON request body');
@@ -125,6 +125,47 @@ it('skips an invalid offer and pays the compatible offer on the same HTTP respon
     expect(await (await buyer.fetch(f.url)).text()).toBe('result');
     expect(f.payments).toEqual(['second']);
     expect(f.platform).toHaveBeenCalledTimes(1);
+  } finally {
+    await f.close();
+  }
+});
+
+it.each([0, 1])('declines the selected offer after allowing %i paid attempts', async (allowed) => {
+  const f = await fixture('repeat');
+  try {
+    const prompts: string[] = [];
+    const buyer = Mppx.create({
+      ...f.config,
+      maxPaymentRetries: 2,
+      orderChallenges: (offers) => offers.filter(({ challenge }) => challenge.id === 'second'),
+      onChallenge: (challenge) => {
+        prompts.push(challenge.id);
+        return Promise.resolve(prompts.length <= allowed ? undefined : false);
+      },
+    });
+    const response = await buyer.fetch(f.url);
+    expect(response.status).toBe(402);
+    expect(await response.text()).toBe('{}');
+    expect(prompts).toEqual(allowed ? ['second', 'second'] : ['second']);
+    expect(f.platform).toHaveBeenCalledTimes(allowed);
+    expect(f.payments).toEqual(allowed ? ['second'] : []);
+  } finally {
+    await f.close();
+  }
+});
+
+it('counts a whole-unit InFlow amount of "1" as one raw unit even when the seller returns 500', async () => {
+  const f = await fixture('error');
+  try {
+    const total: Spend.AssetLimit = { network: 'inflow', asset: 'USD', amount: 100n };
+    const budget = Budget.create({ total });
+    const buyer = Mppx.create({ ...f.config, authorize: budget });
+    const response = await buyer.fetch(f.url);
+    expect(response.status).toBe(500);
+    expect(Spend.readReceipt(response)).toBeUndefined();
+    expect(f.payments).toEqual(['first']);
+    expect(budget.spent()).toEqual({ ...total, amount: 1n });
+    expect(budget.remaining().amount).toBe(99n);
   } finally {
     await f.close();
   }
