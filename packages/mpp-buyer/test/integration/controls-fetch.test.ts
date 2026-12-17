@@ -14,6 +14,8 @@ it.each([
   ['tempo', 'rejected'],
   ['tempo', 'default'],
   ['tempo', 'budget'],
+  ['tempo', 'proof'],
+  ['tempo', 'mixed'],
 ] as const)('enforces %s limits through real MPP fetch: %s', async (kind, scenario) => {
   const paths: string[] = [];
   const challenge = {
@@ -25,17 +27,27 @@ it.each([
       kind === 'inflow'
         ? { amount: '1.01', currency: 'USD' }
         : {
-            amount: '1010000',
+            amount: scenario === 'mixed' ? '1' : '1010000',
             currency: '0x1111111111111111111111111111111111111111',
             methodDetails: { chainId: 4217 },
           },
     ),
   };
+  const proof = {
+    ...challenge,
+    id: 'proof',
+    request: encode({
+      amount: '0',
+      currency: '0x1111111111111111111111111111111111111111',
+      methodDetails: { chainId: 4217 },
+    }),
+  };
+  const offers = scenario === 'proof' ? [proof] : scenario === 'mixed' ? [proof, challenge] : [challenge];
   const server = createServer((request, response) => {
     const path = request.url ?? '';
     paths.push(path);
     if (path === '/paid' && request.headers.authorization === undefined) {
-      response.writeHead(402, { 'WWW-Authenticate': renderChallengeHeader(challenge) }).end('{}');
+      response.writeHead(402, { 'WWW-Authenticate': offers.map(renderChallengeHeader).join(', ') }).end('{}');
     } else if (path === '/v1/transactions/mpp') {
       response.setHeader('Content-Type', 'application/json');
       response.end(
@@ -101,13 +113,22 @@ it.each([
       expect(budget.remaining().amount).toBe(990000n);
       return;
     }
-    const client = Mppx.create(config);
-    if (scenario === 'rejected') {
+    const selected: string[] = [];
+    const client = Mppx.create({
+      ...config,
+      onChallenge: (offer) => {
+        selected.push(offer.id);
+        return Promise.resolve(undefined);
+      },
+    });
+    if (scenario === 'rejected' || scenario === 'proof') {
       await expect(client.fetch(`${baseUrl}/paid`)).rejects.toThrow();
       expect(paths).toEqual(['/paid']);
+      expect(selected).toEqual([]);
     } else {
       expect(await (await client.fetch(`${baseUrl}/paid`)).text()).toBe('paid');
       expect(paths).toEqual(['/paid', '/v1/transactions/mpp', '/paid']);
+      expect(selected).toEqual(['limit-test']);
     }
   } finally {
     method.cleanup();
@@ -189,3 +210,21 @@ it.each(['limit', 'cancel'] as const)('rejects CARD %s before requesting a crede
   ).rejects.toThrow();
   expect(fetch).not.toHaveBeenCalled();
 });
+
+it.each(['0', '00', '-0', '+0', '-1', '0.0', 'bad'])(
+  'rejects managed Tempo amount %s before platform contact',
+  async (amount) => {
+    const fetch = vi.fn<typeof globalThis.fetch>();
+    const method = tempo({ apiKey: 'synthetic', fetch });
+    const challenge = {
+      id: 'test',
+      realm: 'seller.test',
+      method: 'tempo' as const,
+      intent: 'charge' as const,
+      request: { amount, methodDetails: { chainId: 4217 } },
+    };
+    expect(method.canHandleChallenge?.({ challenge })).toBe(false);
+    await expect(method.createCredential({ challenge, context: {} })).rejects.toThrow('positive');
+    expect(fetch).not.toHaveBeenCalled();
+  },
+);

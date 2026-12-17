@@ -112,8 +112,9 @@ try {
 ```
 
 This hook covers automatic fetch payments when no event handler supplies a credential. Manual credential creation does
-not call it. For MCP, use `onPaymentRequired` instead: return `true` to continue or `false` to decline. A subsequent
-`402` can prompt another decision. Polling a pending approval checks the same transaction.
+not call it. A subsequent HTTP `402` can prompt another decision. Polling a pending approval checks the same
+transaction. For MCP, use `onPaymentRequired` and return `true` to continue or `false` to decline. The InFlow MCP
+wrapper asks at most once per tool invocation.
 
 `maxPaymentRetries: 1` permits one paid attempt after the initial response. A failed paid request is not proof that
 payment failed. For a disconnected paid request, `fetch` throws the original transport error, while `onPaymentFailed`
@@ -140,7 +141,9 @@ authentication forms are mutually exclusive.
   The returned method is augmented with `cleanup()` (aborts any in-flight poll) and `cancelApproval(approvalId)`
   (fire-and-forget cancel of a backing approval, e.g. for out-of-process resumption).
 - `tempo(parameters)` — the buyer `tempo` client method. It uses the same InFlow buyer endpoints and returns the
-  server-produced Tempo credential.
+  server-produced Tempo credential for positive amounts. A zero charge requests wallet ownership proof. Use an
+  independently controlled wallet with a trusted Seller realm for that offer. The managed treasury cannot prove an
+  individual Buyer's wallet ownership.
 - `card(parameters)` — the buyer `card/charge` method for Visa payments using a linked card and its VIC allowance. It
   supports `cleanup()` and `cancelApproval(approvalId)` like the other buyer methods.
 - `cardContextSchema` and `CardPaymentOptions` — required merchant name, website URL and country code, with an optional
@@ -173,7 +176,7 @@ const res = await fetch('https://api.example.com/widgets');
 // 402 → InFlow fulfils the challenge → request is replayed with the advertised payment header.
 ```
 
-For MCP tools, install the optional SDK and use the same InFlow method with the foundation wrapper:
+For MCP tools, install the optional SDK and use the same InFlow method with the InFlow wrapper:
 
 ```bash
 pnpm add @inflowpayai/mpp-buyer mppx @modelcontextprotocol/sdk
@@ -183,6 +186,19 @@ The wrapper modifies and returns the original MCP client. Free tools pass throug
 the payment challenge and retries the tool call with the resulting credential. `onPaymentRequired` receives the selected
 challenge: return `true` to continue or `false` to reject the payment. If the hook is omitted, compatible payments
 proceed automatically, so provide it unless automatic payment is intentional.
+
+One tool invocation creates at most one credential. An explicit request for the identical unexpired challenge can resend
+that credential once. A replacement, rejection or lost paid response stops with `PaymentOutcomeUnknownError`. Reconcile
+the original payment before starting a new call. A credential resend cannot guarantee that the tool executes only once.
+Import the wrapper from `@inflowpayai/mpp-buyer/mcp` to apply this policy. Calling `mppx/mcp/client` directly can
+request another credential even when the same challenge returns. A per-payment cap would allow two
+$4 requests under a $5 limit. See [mppx discussion #1593](https://github.com/wevm/mppx/discussions/1593) for separate
+payment and resend limits.
+
+If `mppx/mcp/client` already wraps the client, InFlow replaces its payment configuration. Pass the methods, limits and
+approval callbacks you want to keep when calling InFlow’s `McpClient.wrap`. Avoid nesting other payment adapters. An
+inner adapter can pay before your outer approval callback runs or start its own retry loop.
+[mppx discussion #1594](https://github.com/wevm/mppx/discussions/1594) tracks public access to the original `callTool`.
 
 ```ts
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
