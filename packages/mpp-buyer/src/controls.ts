@@ -90,6 +90,8 @@ export function tempoControls(parameters: TempoBuyerParameters) {
     recipient?: string | undefined;
     methodDetails?: { chainId?: number | undefined; splits?: readonly { recipient: string }[] | undefined } | undefined;
   }) => {
+    if (!/^\d+$/.test(request.amount) || BigInt(request.amount) === 0n)
+      throw new Error('Managed Tempo charges require a positive amount in base units.');
     const chainId = request.methodDetails?.chainId;
     // Managed signing happens on the server; an absent chain cannot be inferred from a local wallet.
     if (chains && (chainId === undefined || !chains.includes(chainId)))
