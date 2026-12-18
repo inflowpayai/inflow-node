@@ -94,6 +94,9 @@ pnpm add @inflowpayai/mpp-seller mppx
 pnpm add @inflowpayai/mpp-buyer mppx
 ```
 
+InFlow Sellers can accept Stripe Shared Payment Tokens. Buyers who already have a token use `stripe.charge({ spt })`
+from `mppx/client` directly, without an InFlow Buyer approval.
+
 See the [MPP product docs](./docs/mpp/README.md) for the seller/buyer integration shape. See the
 [Seller HTTP error-response notes](./packages/mpp-seller/README.md#http-error-responses-and-upstream-behavior) for the
 transport configuration and the mppx behavior it corrects.
