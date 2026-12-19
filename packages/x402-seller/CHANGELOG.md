@@ -1,5 +1,18 @@
 # @inflowpayai/x402-seller
 
+## 0.11.2
+
+### Patch Changes
+
+- [#136](https://github.com/inflowpayai/inflow-node/pull/136)
+  [`3055c77`](https://github.com/inflowpayai/inflow-node/commit/3055c7765588e2406175d979d4b5eee08894c96c) Thanks
+  [@nkavian](https://github.com/nkavian)! - Allow exact Solana splits within the platform's advertised recipient limit
+  using existing token accounts. Preserve the gross amount and ordered distribution when requesting managed signatures
+  and issuing seller offers.
+- Updated dependencies
+  [[`3055c77`](https://github.com/inflowpayai/inflow-node/commit/3055c7765588e2406175d979d4b5eee08894c96c)]:
+  - @inflowpayai/x402@0.13.2
+
 ## 0.11.1
 
 ### Patch Changes

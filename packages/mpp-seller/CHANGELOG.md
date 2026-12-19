@@ -1,5 +1,15 @@
 # @inflowpayai/mpp-seller
 
+## 0.13.1
+
+### Patch Changes
+
+- [#136](https://github.com/inflowpayai/inflow-node/pull/136)
+  [`3055c77`](https://github.com/inflowpayai/inflow-node/commit/3055c7765588e2406175d979d4b5eee08894c96c) Thanks
+  [@nkavian](https://github.com/nkavian)! - Use the connected Stripe profile's livemode in charge challenges so buyers
+  can detect a test or live mode mismatch before requesting a token. When the profile omits livemode, preserve the
+  route's setting.
+
 ## 0.13.0
 
 ### Minor Changes
