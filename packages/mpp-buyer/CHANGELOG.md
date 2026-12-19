@@ -1,5 +1,26 @@
 # @inflowpayai/mpp-buyer
 
+## 0.11.0
+
+### Minor Changes
+
+- [#131](https://github.com/inflowpayai/inflow-node/pull/131)
+  [`a559a9d`](https://github.com/inflowpayai/inflow-node/commit/a559a9d32853fefda2574d46051bec539416d370) Thanks
+  [@nkavian](https://github.com/nkavian)! - Re-export `Budget` and `Spend` from `mppx/client` for optional charge
+  accounting. Payment defaults are unchanged.
+
+### Patch Changes
+
+- [#134](https://github.com/inflowpayai/inflow-node/pull/134)
+  [`c921bc9`](https://github.com/inflowpayai/inflow-node/commit/c921bc977581cd88f2ba8b739b2a68ff57f591f7) Thanks
+  [@nkavian](https://github.com/nkavian)! - Skip zero-amount Tempo wallet proofs during managed offer selection and
+  reject direct requests before contacting InFlow. Use a separately controlled wallet for ownership proofs.
+
+- [#134](https://github.com/inflowpayai/inflow-node/pull/134)
+  [`c921bc9`](https://github.com/inflowpayai/inflow-node/commit/c921bc977581cd88f2ba8b739b2a68ff57f591f7) Thanks
+  [@nkavian](https://github.com/nkavian)! - Limit automatic MCP tool payments to one credential. Resend it once only for
+  an identical outstanding challenge and report uncertain payment outcomes for reconciliation.
+
 ## 0.10.0
 
 ### Minor Changes
