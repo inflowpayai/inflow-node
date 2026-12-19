@@ -9,7 +9,7 @@ import type {
 import type { PaymentOption } from '@x402/core/http';
 import type { AssetAmount, Price } from '@x402/core/types';
 import { parseMoney } from '@x402/core/utils';
-import { getExtra } from '@inflowpayai/x402/extras';
+import { getExtra, unsupportedSolanaTransfers } from '@inflowpayai/x402/extras';
 
 import { X402PriceParseError } from './errors.js';
 import type { InflowSellerClient } from './seller-client.js';
@@ -45,7 +45,7 @@ export interface PriceSpec {
   currency?: 'USD' | 'USDC' | 'USDT' | 'PYUSD' | (string & {});
 }
 
-type ResolvedPaymentOption = Omit<PaymentOption, 'price'> & { price: AssetAmount };
+type ResolvedPaymentOption = Omit<PaymentOption, 'price' | 'payTo'> & { price: AssetAmount; payTo: string };
 
 /** Options accepted by {@link inflowAccepts}. */
 export interface InflowAcceptsOptions {
@@ -220,10 +220,14 @@ function buildAtomicAccepts(
         );
       }
     }
+    const extra = structuredClone({ ...selected.extra, ...resolved.extra });
+    if (unsupportedSolanaTransfers({ ...selected, amount: resolved.amount, extra }, config.supported)) {
+      throw new Error('Unsupported Solana split or recipient token-account creation');
+    }
     return {
       ...selected,
       price: { asset: resolved.asset, amount: resolved.amount },
-      extra: structuredClone({ ...selected.extra, ...resolved.extra }),
+      extra,
     };
   });
 }

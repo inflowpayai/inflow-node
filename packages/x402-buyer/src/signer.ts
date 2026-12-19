@@ -14,7 +14,7 @@ import type {
   X402BuyerSupportedResponse,
 } from '@inflowpayai/x402';
 import { EXTENSION_REGISTRY, validatePaymentId } from '@inflowpayai/x402/extensions';
-import { getExtra } from '@inflowpayai/x402/extras';
+import { getExtra, unsupportedSolanaTransfers } from '@inflowpayai/x402/extras';
 
 import {
   X402AdapterRoutingError,
@@ -64,16 +64,6 @@ export function rejectCircleGatewayRequirement(requirement: PaymentRequirements)
       'Circle Gateway payments are not supported by InFlow.',
     );
   }
-}
-
-function requiresUnsupportedSolanaTransfers(requirement: PaymentRequirements): boolean {
-  if (requirement.scheme !== SCHEMES.EXACT || !requirement.network.startsWith('solana:')) return false;
-  const splits = getExtra(requirement.extra, 'splits');
-  // The managed platform signer builds one transfer and cannot create recipient token accounts.
-  return (
-    (splits !== undefined && splits !== null && (!Array.isArray(splits) || splits.length !== 0)) ||
-    getExtra(requirement.extra, 'ataCreationRequired') === true
-  );
 }
 
 /**
@@ -133,7 +123,7 @@ export async function createInflowSigner(options: SignerOptions): Promise<Inflow
   function supports(requirement: PaymentRequirements): boolean {
     if (typeof requirement.asset !== 'string') return false;
     if (isCircleGatewayRequirement(requirement)) return false;
-    if (requiresUnsupportedSolanaTransfers(requirement)) return false;
+    if (unsupportedSolanaTransfers(requirement, supportedCache.value?.kinds)) return false;
     if (getExtra(requirement.extra, EXTRA_KEYS.ASSET_TRANSFER_METHOD) === ASSET_TRANSFER_METHODS.PERMIT2) return false;
     const cached = supportedCache.value;
     if (cached === undefined) return false;
@@ -174,11 +164,12 @@ export async function createInflowSigner(options: SignerOptions): Promise<Inflow
         'Payment requirement is missing asset.',
       );
     }
-    if (requiresUnsupportedSolanaTransfers(requirement)) {
+    if (unsupportedSolanaTransfers(requirement, supportedCache.value?.kinds)) {
       throw new X402AdapterRoutingError(
         requirement.scheme,
         requirement.network,
-        'InFlow-managed Solana payments do not support split transfers or recipient token-account creation.',
+        'InFlow-managed Solana payments require existing recipient token accounts and do not support split transfers ' +
+          'unless the platform advertises support for the requested number of recipients.',
       );
     }
     if (getExtra(requirement.extra, EXTRA_KEYS.ASSET_TRANSFER_METHOD) === ASSET_TRANSFER_METHODS.PERMIT2) {

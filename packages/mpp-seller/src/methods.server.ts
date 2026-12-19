@@ -67,6 +67,7 @@ interface ResolvedMethodDetails {
 }
 
 interface StripeConfig {
+  livemode?: boolean;
   featureFlags: LoadedConfig['featureFlags'];
   networkId: string;
   paymentMethodTypes: string[];
@@ -505,6 +506,7 @@ export async function stripe(
         z.transform((request: StripeRequest): StripeRequest => ({
           ...request,
           ...defaults,
+          ...(loaded.livemode === undefined ? {} : { livemode: loaded.livemode }),
           paymentMethodTypes: [...defaults.paymentMethodTypes],
         })),
         StripeMethods.charge.schema.request,
@@ -653,6 +655,7 @@ function deriveTempoMethodDetails(
 function resolveStripeConfig(config: Awaited<ReturnType<MppClient['getConfig']>>): StripeConfig {
   const method = config.supportedMethods.find((entry) => entry.id === 'stripe');
   const methodDetails: Record<string, unknown> | undefined = method?.methodDetails;
+  const livemode = methodDetails?.['livemode'];
   const networkId = methodDetails?.['networkId'];
   const paymentMethodTypes = methodDetails?.['paymentMethodTypes'];
   if (
@@ -667,6 +670,7 @@ function resolveStripeConfig(config: Awaited<ReturnType<MppClient['getConfig']>>
   }
   return {
     featureFlags: config.featureFlags,
+    ...(typeof livemode === 'boolean' ? { livemode } : {}),
     networkId,
     paymentMethodTypes: [...paymentMethodTypes],
   };

@@ -86,6 +86,77 @@ async function setup(advertised: unknown, supported?: readonly (0 | 1)[], manage
   return { client, required, signer, signTransactions, feePayer, rpc };
 }
 
+describe('managed Solana splits', () => {
+  it('declines invalid or unsupported distributions before approval', async () => {
+    const { required, signer } = await setup([0, 1]);
+    const accepted = required.accepts[0];
+    if (!accepted) throw new Error('Missing offer');
+    const other = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(3));
+    const post = vi.fn(() => HttpResponse.error());
+    service.use(
+      http.get('https://api.inflowpay.ai/v1/transactions/x402-supported', () =>
+        HttpResponse.json({ kinds: [{ scheme: 'exact', network, x402Version: 2, extra: { maxSplits: 1 } }] }),
+      ),
+      http.post('https://api.inflowpay.ai/v1/transactions/x402', post),
+    );
+    const buyer = await createInflowClient({ apiKey: 'synthetic' });
+    const leg = { payTo: other.address, amount: '1000' };
+    const typo = other.address.slice(0, -1) + '0';
+    for (const { payTo = accepted.payTo, splits } of [
+      { splits: [leg, { ...leg, payTo: signer.address }] },
+      { splits: [{ ...leg, ataCreationRequired: true }] },
+      { splits: null },
+      { splits: [leg], payTo: typo },
+      { splits: [{ ...leg, payTo: typo }] },
+      { splits: [{ ...leg, memo: 'é'.repeat(283) + 'a' }] },
+    ]) {
+      const offer = { ...accepted, payTo, extra: { ...accepted.extra, maxSplits: 8, splits } };
+      expect(await buyer.selectInflowRequirement({ ...required, accepts: [offer] })).toBeNull();
+      await expect(buyer.prepareInflowPayment(offer, required)).rejects.toBeInstanceOf(X402AdapterRoutingError);
+    }
+    expect(post).not.toHaveBeenCalled();
+  });
+
+  it.each([0, 1])('requests one managed signature for the full version %s distribution', async (version) => {
+    const { client: external, required } = await setup([version]);
+    const first = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(5));
+    const primary = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(3));
+    const second = await createKeyPairSignerFromPrivateKeyBytes(new Uint8Array(32).fill(4));
+    const accepted = required.accepts[0];
+    if (!accepted) throw new Error('Missing offer');
+    const splits = [
+      { payTo: first.address, amount: '1000', memo: 'é'.repeat(283) },
+      { payTo: second.address, amount: '2000' },
+    ];
+    const offer = { ...accepted, payTo: primary.address, extra: { ...accepted.extra, splits } };
+    const offers = { ...required, accepts: [offer] };
+    const signed = await external.createPaymentPayload(offers);
+    const created = vi.fn();
+    service.use(
+      http.get('https://api.inflowpay.ai/v1/transactions/x402-supported', () =>
+        HttpResponse.json({
+          kinds: [{ scheme: 'exact', network, x402Version: 2, extra: { maxSplits: 8, transactionVersions: [0, 1] } }],
+        }),
+      ),
+      http.post('https://api.inflowpay.ai/v1/transactions/x402', async ({ request }) => {
+        created(await request.json());
+        return HttpResponse.json({ approvalId: 'approval', approvalStatus: 'APPROVED', transactionId: 'split' });
+      }),
+      http.get('https://api.inflowpay.ai/v1/transactions/split/x402', () =>
+        HttpResponse.json({
+          status: 'SETTLED',
+          encodedPayload: Buffer.from(JSON.stringify(signed)).toString('base64'),
+          paymentPayload: signed,
+        }),
+      ),
+    );
+    const buyer = await createInflowClient({ apiKey: 'synthetic' });
+    expect(await buyer.selectInflowRequirement(offers)).toEqual(offer);
+    expect(await buyer.createPaymentPayload(offers)).toEqual(signed);
+    expect(created).toHaveBeenCalledExactlyOnceWith({ accept: offer, resource: required.resource, x402Version: 2 });
+  });
+});
+
 describe('external Solana signing through InflowClient', () => {
   it.each([0, 1])('signs version %s split offers externally without requesting managed approval', async (version) => {
     const { client, required, signer, feePayer, signTransactions } = await setup([version], undefined, true);

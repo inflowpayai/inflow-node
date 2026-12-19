@@ -281,6 +281,56 @@ describe('request pricing through foundation Express', () => {
     }
   });
 
+  it('binds the ordered Solana distribution through challenge, verification and settlement', async () => {
+    const network = 'solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1';
+    const asset = '4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU';
+    const payTo = 'EdmxWPmx2WH6WgFfTdu9xfkYf3k1g5wD1zccTVySEEh1';
+    const leg = { payTo: '9hSR6S7WPtxmTojgo6GG3k4yDPecgJY292j7xrsUGWBu', amount: '10000', memo: 'é'.repeat(283) };
+    const splits = [leg, { payTo: 'AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9', amount: '30000' }];
+    const config = structuredClone(SAMPLE_CONFIG);
+    const mint = config.assets.find((a) => a.blockchain === 'SOLANA');
+    const wallet = config.wallets.find((w) => w.blockchain === 'SOLANA');
+    if (!mint || !wallet) throw new Error('Missing Solana fixture');
+    Object.assign(mint, { network, assetId: asset });
+    Object.assign(wallet, { network, address: payTo, feePayer: '8SFqwqnq4whPhs8icwHA2hQg3hUoN1qrCLK1SBx3WKwe' });
+    config.supported.push({
+      scheme: 'exact',
+      network,
+      x402Version: 2,
+      extra: { maxSplits: 8, transactionVersions: [0, 1] },
+    });
+    const price = { amount: '500000', asset, extra: { splits } };
+    const typo = leg.payTo.slice(0, -1) + '0';
+    for (const invalid of [null, [{ ...leg, payTo: typo }], [{ ...leg, memo: 'é'.repeat(283) + 'a' }]]) {
+      await expect(
+        inflowAccepts(fakeSellerClient(config), {
+          networks: [network],
+          price: { ...price, extra: { splits: invalid } },
+        }),
+      ).rejects.toThrow('Unsupported Solana split');
+    }
+    const invalidPrimary = { ...config, wallets: [{ ...wallet, address: typo }] };
+    await expect(inflowAccepts(fakeSellerClient(invalidPrimary), { networks: [network], price })).rejects.toThrow(
+      'Unsupported Solana split',
+    );
+    const harness = await fixture(() => price, { networks: [network] }, config);
+    try {
+      const [offer] = await requirements(await harness.request());
+      if (!offer) throw new Error('Missing Solana offer');
+      expect(offer).toMatchObject({ amount: '500000', payTo, extra: { splits, transactionVersions: [0, 1] } });
+      const changed = await harness.request({}, { ...offer, extra: { ...offer.extra, splits: [...splits].reverse() } });
+      await requirements(changed);
+      expect(harness.events).toEqual([]);
+      const paid = await harness.request({}, offer);
+      expect(paid.status).toBe(200);
+      await paid.arrayBuffer();
+      expect(harness.events).toEqual(['verify', 'handler', 'settle']);
+      expect(harness.settled).toEqual([offer]);
+    } finally {
+      await harness.close();
+    }
+  });
+
   it.each([0.25, '$0.25', '0.25 USD', '0.25 USDC', 1e-6])(
     'resolves money %j on Solana and retains the fee payer',
     async (price) => {
