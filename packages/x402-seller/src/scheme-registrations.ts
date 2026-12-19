@@ -1,6 +1,6 @@
 import { ASSET_TRANSFER_METHODS, EXTRA_KEYS, SCHEMES } from '@inflowpayai/x402';
 import type { PaymentScheme } from '@inflowpayai/x402';
-import { getExtra } from '@inflowpayai/x402/extras';
+import { getExtra, unsupportedSolanaTransfers } from '@inflowpayai/x402/extras';
 import { SDK_DEFAULT_ASSET_TRANSFER_METHOD } from '@x402/core/server';
 import type {
   AssetAmount,
@@ -170,9 +170,12 @@ function inflowPassthroughScheme(
     },
     enhancePaymentRequirements(
       paymentRequirements: PaymentRequirements,
-      _supportedKind: SupportedKind,
+      supportedKind: SupportedKind,
       _facilitatorExtensions: string[],
     ): Promise<PaymentRequirements> {
+      if (unsupportedSolanaTransfers(paymentRequirements, [supportedKind])) {
+        return Promise.reject(new Error('Unsupported Solana split or recipient token-account creation'));
+      }
       return Promise.resolve(paymentRequirements);
     },
   };

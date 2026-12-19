@@ -163,8 +163,9 @@ EIP-2612 sponsorship, use `@x402/evm` 2.27.0 or later and supply the network's `
 allowance reads. The seller must declare sponsorship for a compatible token; the foundation signs an exact-amount permit
 when allowance is insufficient.
 
-InFlow-managed Solana signing does not support offers that split a payment across recipients or require creating a
-recipient token account. Register a compatible external-wallet scheme to pay those offers.
+InFlow-managed Solana payments require existing recipient token accounts. Splits are available only when the platform
+advertises a split limit for the network and the offer stays within it. Register a compatible external-wallet scheme for
+offers that InFlow cannot sign.
 
 ### External-wallet spending controls
 

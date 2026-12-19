@@ -266,6 +266,24 @@ describe('inflowSchemeRegistrations — passthrough scheme.parsePrice', () => {
 });
 
 describe('inflowSchemeRegistrations — passthrough scheme.enhancePaymentRequirements', () => {
+  it('rejects a split when the selected facilitator lacks the capability', async () => {
+    const network = 'solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp';
+    const registration = (await inflowSchemeRegistrations(fakeSellerClient())).find((r) => r.network === network);
+    if (!registration) throw new Error('Missing Solana registration');
+    const requirement: PaymentRequirements = {
+      scheme: 'exact',
+      network,
+      amount: '100',
+      asset: 'mint',
+      payTo: 'primary',
+      maxTimeoutSeconds: 60,
+      extra: { splits: [{ payTo: 'recipient', amount: '1' }] },
+    };
+    await expect(
+      registration.server.enhancePaymentRequirements(requirement, { scheme: 'exact', network, x402Version: 2 }, []),
+    ).rejects.toThrow('Unsupported Solana split');
+  });
+
   it('returns the input PaymentRequirements unchanged (identity passthrough)', async () => {
     const registrations = await inflowSchemeRegistrations(fakeSellerClient());
     const reg = registrations[0];

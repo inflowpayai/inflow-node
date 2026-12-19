@@ -33,6 +33,17 @@ const INSTRUMENT_METHOD = {
   decimals: 18,
 };
 
+it('refuses unsupported Solana distributions even when the price claims support', async () => {
+  const network = 'solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp';
+  const client = await makeClient();
+  const price = {
+    asset: 'SoLaNaUSDCMint00000000000000000000000000d',
+    amount: '100',
+    extra: { maxSplits: 8, splits: [{ payTo: 'recipient', amount: '1' }] },
+  };
+  await expect(inflowAccepts(client, { price, networks: [network] })).rejects.toThrow('Unsupported Solana split');
+});
+
 describe('Solana transaction versions', () => {
   it.each([undefined, [0], [1], [0, 1]])(
     'preserves server-advertised versions %j without inventing support',

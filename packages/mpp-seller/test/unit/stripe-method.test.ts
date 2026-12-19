@@ -1,7 +1,9 @@
 import { decode, decodeReceipt, encode, parseChallengeHeader } from '@inflowpayai/mpp';
 import type { MppConfigResponse } from '@inflowpayai/mpp';
 import { Credential, Receipt } from 'mppx';
-import { Mppx } from 'mppx/server';
+import { Mppx as Buyer } from 'mppx/client';
+import { Mppx, Transport } from 'mppx/server';
+import { charge } from 'mppx/stripe/client';
 import { http, HttpResponse } from 'msw';
 import { setupServer } from 'msw/node';
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
@@ -19,7 +21,7 @@ beforeAll(() => server.listen({ onUnhandledRequest: 'error' }));
 afterEach(() => server.resetHandlers());
 afterAll(() => server.close());
 
-function config(overrides: Partial<MppConfigResponse> = {}): MppConfigResponse {
+function config(overrides: Partial<MppConfigResponse> = {}, livemode?: boolean): MppConfigResponse {
   return {
     sellerId: '22222222-2222-2222-2222-222222222222',
     featureFlags: { idempotencyKeyEnabled: true },
@@ -28,7 +30,11 @@ function config(overrides: Partial<MppConfigResponse> = {}): MppConfigResponse {
       {
         id: 'stripe',
         label: 'Stripe',
-        methodDetails: { networkId: NETWORK_ID, paymentMethodTypes: ['card', 'link'] },
+        methodDetails: {
+          networkId: NETWORK_ID,
+          paymentMethodTypes: ['card', 'link'],
+          ...(livemode === undefined ? {} : { livemode }),
+        },
         supportedCurrencies: ['USD'],
         supportedIntents: ['charge'],
       },
@@ -176,6 +182,70 @@ describe('Stripe seller method', () => {
 
     expect(fetch).toHaveBeenCalledTimes(4);
     expect(signals.every((signal) => signal.aborted)).toBe(true);
+  });
+
+  it.each([
+    [true, false],
+    [false, true],
+    [true, true],
+    [false, false],
+    [true, undefined],
+    [false, undefined],
+    [undefined, false],
+    [undefined, true],
+    [undefined, undefined],
+  ] as const)('signs profile livemode %s with route mode %s over HTTP and MCP', async (profile, route) => {
+    mockConfig(config({}, profile));
+    const { method, mppx } = await makeMppx();
+    const terms = { amount: '1', ...(route === undefined ? {} : { livemode: route }) };
+    const result = await mppx.charge(terms)(new Request('https://app.test/widgets'));
+    if (result.status !== 402) throw new Error('expected 402');
+    const expected = profile ?? route;
+    const request = requestFrom(result.challenge);
+    expect(request['methodDetails']).toStrictEqual({
+      networkId: NETWORK_ID,
+      paymentMethodTypes: ['card', 'link'],
+      ...(expected === undefined ? {} : { livemode: expected }),
+    });
+    const mcp = Mppx.create({ methods: [method], realm: 'app.test', secretKey: SECRET, transport: Transport.mcp() });
+    const tool = await mcp.charge(terms)({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'widgets' } });
+    if (tool.status !== 402) throw new Error('expected MCP challenge');
+    expect(tool.challenge).toMatchObject({ error: { data: { challenges: [{ request }] } } });
+  });
+
+  it.each([
+    [true, false],
+    [false, true],
+    [true, true],
+    [false, false],
+    [true, undefined],
+    [undefined, false],
+  ] as const)('checks profile mode %s before upstream buyer mode %s obtains a token', async (profile, buyerMode) => {
+    mockConfig(config({}, profile));
+    const { mppx } = await makeMppx();
+    const lifecycle = mockLifecycle();
+    const handler = mppx.charge({ amount: '1' });
+    const spt = vi.fn(() => Promise.resolve('spt_test_only'));
+    const fetch = vi.fn<typeof globalThis.fetch>(async (input, init) => {
+      const result = await handler(new Request(input, init));
+      return result.status === 402 ? result.challenge : result.withReceipt(new Response('paid'));
+    });
+    const buyer = Buyer.create({
+      methods: [charge({ spt, ...(buyerMode === undefined ? {} : { livemode: buyerMode }) })],
+      fetch,
+      polyfill: false,
+    });
+    const response = buyer.fetch('https://app.test/widgets');
+    if (profile !== undefined && buyerMode !== undefined && profile !== buyerMode) {
+      await expect(response).rejects.toThrow('mode');
+      expect(spt).not.toHaveBeenCalled();
+      expect(fetch).toHaveBeenCalledTimes(1);
+    } else {
+      expect((await response).status).toBe(200);
+      expect(spt).toHaveBeenCalledTimes(1);
+      expect(fetch).toHaveBeenCalledTimes(2);
+      expect(lifecycle.order).toEqual(['validate', 'broadcast']);
+    }
   });
 
   it('uses the server-authoritative profile with the official mppx Stripe charge schema', async () => {
